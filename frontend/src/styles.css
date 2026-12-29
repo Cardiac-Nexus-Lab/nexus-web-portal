@@ -426,42 +426,43 @@ footer span { color: #75ced3; }
 
 /* AUTHENTICATION PAGE (SIGN IN / REGISTER) */
 .auth-page-wrapper {
-  position: relative;
   min-height: 100vh;
   background: var(--bg-public);
   display: flex;
   flex-direction: column;
   padding: 40px 20px;
 }
-/* College logo and department on the left, college name on the right */
+/* Department on the left, login card in the centre, college name on the right */
 .auth-institution {
-  position: absolute;
-  top: 28px;
-  left: 40px;
-  right: 40px;
   display: flex;
   justify-content: space-between;
   align-items: center;
+  width: 100%;
+  max-width: 440px;
+  margin: 0 auto 20px;
   font-family: var(--font-heading);
   color: var(--text-dark);
-  pointer-events: none;
 }
-.auth-department { display: flex; align-items: center; gap: 14px; font-size: 20px; font-weight: 700; }
-.auth-department img { width: 96px; height: 96px; object-fit: contain; }
-.auth-college { text-align: right; line-height: 1.2; }
-.auth-college b { display: block; font-size: 30px; color: #0b7584; }
-.auth-college span { font-size: 17px; font-weight: 600; }
-@media (max-width: 1150px) {
-  .auth-institution {
-    position: static;
-    width: 100%;
-    max-width: 440px;
-    margin: 0 auto 20px;
+.auth-department { display: flex; align-items: center; gap: 10px; font-size: 15px; font-weight: 700; }
+.auth-department img { width: 64px; height: 64px; object-fit: contain; }
+.auth-college { text-align: center; line-height: 1.2; }
+.auth-college b { display: block; font-size: 22px; color: #0b7584; }
+.auth-college span { font-size: 13px; font-weight: 600; }
+@media (min-width: 1000px) {
+  .auth-page-wrapper {
+    display: grid;
+    grid-template-columns: 1fr 440px 1fr;
+    grid-template-rows: auto 1fr;
   }
-  .auth-department { gap: 10px; font-size: 15px; }
-  .auth-department img { width: 64px; height: 64px; }
-  .auth-college b { font-size: 22px; }
-  .auth-college span { font-size: 13px; }
+  .auth-institution { display: contents; }
+  .auth-department, .auth-college { grid-row: 2; align-self: center; justify-self: center; }
+  .auth-department { grid-column: 1; flex-direction: column; gap: 14px; font-size: 22px; text-align: center; }
+  .auth-department img { width: 120px; height: 120px; }
+  .auth-college { grid-column: 3; }
+  .auth-college b { font-size: 40px; }
+  .auth-college span { font-size: 22px; font-weight: 700; }
+  .auth-page-header { grid-column: 2; grid-row: 1; }
+  .auth-page-card { grid-column: 2; grid-row: 2; }
 }
 .auth-page-header {
   max-width: 440px;
