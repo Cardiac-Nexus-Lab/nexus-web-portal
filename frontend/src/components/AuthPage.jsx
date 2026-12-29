@@ -475,6 +475,17 @@ export function AuthPage({ onAuthSuccess, onBackToPublic }) {
 
   return (
     <div className="auth-page-wrapper">
+      <div className="auth-institution">
+        <div className="auth-department">
+          <img src="/sjcit-logo.png" alt="SJCIT logo" />
+          <span>Department of CSE</span>
+        </div>
+        <div className="auth-college">
+          <b>SJCIT</b>
+          <span>Chickballapur</span>
+        </div>
+      </div>
+
       <div className="auth-page-header">
         <button className="text-btn" onClick={onBackToPublic}>← Back to website</button>
       </div>
