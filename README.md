@@ -8,6 +8,19 @@ downloadable PDF report.
 > Institute of Technology. Not a medical device, not validated for clinical use,
 > and never to be used to make decisions about anyone's health.
 
+## What is in this repository
+
+| Folder | Contents |
+| --- | --- |
+| [`frontend`](frontend) | React website, live at <https://cardiac-nexus.vercel.app> |
+| [`backend`](backend) | FastAPI service that runs the models |
+| [`nexus-ai-engine`](nexus-ai-engine) | Snapshot of the AI engine: model code, trained models, test results and [notebooks](nexus-ai-engine/notebooks) |
+| [`documents`](documents) | Project documentation (PDF) |
+
+The AI engine is developed in [its own repository](https://github.com/Cardiac-Nexus-Lab/nexus-ai-engine); the copy here was taken at commit `5a7287d`. To run the backend with this copy, set `CARDIAC_NEXUS_ENGINE` to the full path of the `nexus-ai-engine` folder in `backend/.env`. Its [README](nexus-ai-engine/README.md) has the current test results, which are newer than the figures in the PDF.
+
+Datasets, MRI scans, per-patient tables and saved notebook outputs from the MRI and ECG baseline notebooks are not included.
+
 ## What it does
 
 | Input | Model | Output |

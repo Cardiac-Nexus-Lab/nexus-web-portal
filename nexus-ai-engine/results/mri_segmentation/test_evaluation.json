@@ -1,0 +1,177 @@
+{
+  "checkpoint": "/Users/yashas/Documents/nexus-ai-engine/results/mri_segmentation/mri_segmenter.pt",
+  "selected_epoch": 61,
+  "validation_dice_at_selection": {
+    "RV": 0.9185842312320105,
+    "MYO": 0.8814333970170013,
+    "LV": 0.9427064136919441
+  },
+  "test_patients": 50,
+  "dice": {
+    "RV_ed": {
+      "estimate": 0.9332947305335996,
+      "low": 0.9212367440561362,
+      "high": 0.9438933476847723,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "RV_es": {
+      "estimate": 0.8800121273053874,
+      "low": 0.8600755094241926,
+      "high": 0.8987993048995849,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "MYO_ed": {
+      "estimate": 0.8704596190462546,
+      "low": 0.8531768804197831,
+      "high": 0.8854671348479365,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "MYO_es": {
+      "estimate": 0.895645800112961,
+      "low": 0.8843286923254702,
+      "high": 0.9054490866301746,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "LV_ed": {
+      "estimate": 0.9563598324575997,
+      "low": 0.9499274290701797,
+      "high": 0.962147978032105,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "LV_es": {
+      "estimate": 0.913772032588701,
+      "low": 0.8979410782545447,
+      "high": 0.9293508568585567,
+      "n": 50,
+      "excluded_undefined": 0
+    }
+  },
+  "hausdorff_mm": {
+    "RV_ed": {
+      "estimate": 14.748348799057698,
+      "low": 10.980091366257465,
+      "high": 19.849554020099752,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "RV_es": {
+      "estimate": 15.298438299586229,
+      "low": 12.01798384497305,
+      "high": 20.3415420808168,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "MYO_ed": {
+      "estimate": 7.768565941928355,
+      "low": 6.840368556369588,
+      "high": 8.796522100797402,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "MYO_es": {
+      "estimate": 9.560688386112425,
+      "low": 8.501312889217498,
+      "high": 10.803530873400826,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "LV_ed": {
+      "estimate": 6.4467799819580565,
+      "low": 5.4819070023442,
+      "high": 7.533534425188185,
+      "n": 50,
+      "excluded_undefined": 0
+    },
+    "LV_es": {
+      "estimate": 9.365925426569307,
+      "low": 7.896024886145684,
+      "high": 10.937993937330644,
+      "n": 50,
+      "excluded_undefined": 0
+    }
+  },
+  "derived_measures": {
+    "LV_ejection_fraction_percent": {
+      "correlation": 0.990798321515908,
+      "bias": -0.398265702159853,
+      "limits_of_agreement": [
+        -6.545750299625985,
+        5.749218895306279
+      ],
+      "mean_absolute_error": 2.3637619484561254,
+      "n": 50
+    },
+    "LV_end_diastolic_volume_ml": {
+      "correlation": 0.9963759990073624,
+      "bias": -3.630000000000001,
+      "limits_of_agreement": [
+        -15.559395317450083,
+        8.299395317450081
+      ],
+      "mean_absolute_error": 5.856399999999999,
+      "n": 50
+    },
+    "RV_ejection_fraction_percent": {
+      "correlation": 0.8763598588875642,
+      "bias": 1.8595162668906697,
+      "limits_of_agreement": [
+        -11.376672903402412,
+        15.09570543718375
+      ],
+      "mean_absolute_error": 5.0393871462425555,
+      "n": 50
+    },
+    "RV_end_diastolic_volume_ml": {
+      "correlation": 0.9842277362411328,
+      "bias": -3.731800000000001,
+      "limits_of_agreement": [
+        -27.77725796151947,
+        20.31365796151947
+      ],
+      "mean_absolute_error": 8.963000000000001,
+      "n": 50
+    }
+  },
+  "dice_by_pathology": {
+    "NOR": {
+      "estimate": 0.9116066321906373,
+      "low": 0.8995207572022026,
+      "high": 0.9225838647011733,
+      "n": 10,
+      "excluded_undefined": 0
+    },
+    "MINF": {
+      "estimate": 0.9129286948005074,
+      "low": 0.8958204609871188,
+      "high": 0.9266466649926016,
+      "n": 10,
+      "excluded_undefined": 0
+    },
+    "DCM": {
+      "estimate": 0.9251078003726672,
+      "low": 0.9184021492253751,
+      "high": 0.9318538980618566,
+      "n": 10,
+      "excluded_undefined": 0
+    },
+    "HCM": {
+      "estimate": 0.9084098616950339,
+      "low": 0.8957894967041032,
+      "high": 0.9179963120225133,
+      "n": 10,
+      "excluded_undefined": 0
+    },
+    "RV": {
+      "estimate": 0.8832337959782398,
+      "low": 0.8505710923745493,
+      "high": 0.9128072219668865,
+      "n": 10,
+      "excluded_undefined": 0
+    }
+  }
+}

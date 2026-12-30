@@ -1,0 +1,17 @@
+# Local training and evaluation for the ECG models.
+torch>=2.2
+wfdb>=4.1
+numpy>=1.26
+pandas>=2.2
+scikit-learn>=1.4
+matplotlib>=3.8
+tqdm>=4.66
+
+# Explainability
+captum>=0.7
+scipy>=1.11
+
+# ECG image digitization
+pillow>=10.0
+opencv-python-headless>=4.9
+nibabel>=5.2

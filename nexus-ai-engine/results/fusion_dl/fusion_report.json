@@ -1,0 +1,641 @@
+{
+  "target": "heart disease present (ECG not normal; MRI not NOR; UCI num > 0)",
+  "training_data": {
+    "train": {
+      "ecg": {
+        "records": 1725,
+        "with_disease": 978
+      },
+      "mri": {
+        "records": 230,
+        "with_disease": 176
+      },
+      "clinical": {
+        "records": 588,
+        "with_disease": 325
+      }
+    },
+    "val": {
+      "ecg": {
+        "records": 421,
+        "with_disease": 254
+      },
+      "mri": {
+        "records": 67,
+        "with_disease": 49
+      },
+      "clinical": {
+        "records": 148,
+        "with_disease": 82
+      }
+    },
+    "test": {
+      "ecg": {
+        "records": 2158,
+        "with_disease": 1246
+      },
+      "mri": {
+        "records": 253,
+        "with_disease": 182
+      },
+      "clinical": {
+        "records": 184,
+        "with_disease": 102
+      }
+    }
+  },
+  "virtual_patients": {
+    "train_per_epoch": 8192,
+    "validation": 3000,
+    "test": 5000
+  },
+  "settings": {
+    "optimizer": "AdamW",
+    "learning_rate": 0.0003,
+    "weight_decay": 0.001,
+    "input_dropout": {
+      "ecg": 0.2,
+      "mri": 0.5,
+      "clinical": 0.1
+    },
+    "batch": 64,
+    "schedule": "cosine",
+    "max_epochs": 60,
+    "patience": 8,
+    "modality_dropout": 0.3,
+    "field_dropout": 0.25,
+    "single_frame_mri": 0.35,
+    "solo_loss_weight": 0.3,
+    "parameters": 401261
+  },
+  "selected_epoch": 8,
+  "calibration": {
+    "scale": 0.6629462242126465,
+    "bias": 0.29350152611732483
+  },
+  "thresholds": {
+    "ecg+mri+clinical": 0.31014037132263184,
+    "ecg+mri": 0.43972480297088623,
+    "ecg+clinical": 0.4433215260505676,
+    "ecg": 0.4565000832080841,
+    "mri+clinical": 0.23919028043746948,
+    "mri": 0.3398713171482086,
+    "clinical": 0.49404603242874146,
+    "ecg+mri+clinical (MRI: one frame only)": 0.3969654440879822,
+    "ecg+mri (MRI: one frame only)": 0.4691297113895416,
+    "mri+clinical (MRI: one frame only)": 0.4033450782299042,
+    "mri (MRI: one frame only)": 0.5796972513198853
+  },
+  "test": {
+    "ecg+mri+clinical": {
+      "auroc": {
+        "estimate": 0.9654311999999999,
+        "low": 0.9612253989391389,
+        "high": 0.9696148421688832,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.9675648912855659,
+        "low": 0.9632767941377076,
+        "high": 0.9717893807902231,
+        "resamples": 1000
+      },
+      "brier": 0.0801481232047081,
+      "ece": 0.048568462736159564,
+      "threshold": 0.31014037132263184,
+      "confusion": {
+        "tp": 2378,
+        "fp": 501,
+        "fn": 122,
+        "tn": 1999
+      },
+      "accuracy": 0.8754,
+      "precision": 0.8259812434873219,
+      "recall": 0.9512,
+      "specificity": 0.7996,
+      "f1": 0.8841792154675591,
+      "mean_gate_weight": {
+        "ecg": 0.2785714268684387,
+        "mri": 0.4329075217247009,
+        "clinical": 0.28852105140686035
+      }
+    },
+    "ecg+mri": {
+      "auroc": {
+        "estimate": 0.94618168,
+        "low": 0.9403209756662992,
+        "high": 0.9520865696401589,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.950990596594493,
+        "low": 0.9452886357450064,
+        "high": 0.9567726547349936,
+        "resamples": 1000
+      },
+      "brier": 0.10529589653015137,
+      "ece": 0.06460291714668273,
+      "threshold": 0.43972480297088623,
+      "confusion": {
+        "tp": 2286,
+        "fp": 486,
+        "fn": 214,
+        "tn": 2014
+      },
+      "accuracy": 0.86,
+      "precision": 0.8246753246753247,
+      "recall": 0.9144,
+      "specificity": 0.8056,
+      "f1": 0.8672230652503794,
+      "mean_gate_weight": {
+        "ecg": 0.3997805416584015,
+        "mri": 0.6002194285392761
+      }
+    },
+    "ecg+clinical": {
+      "auroc": {
+        "estimate": 0.9612496,
+        "low": 0.9562845431105997,
+        "high": 0.9656568518144988,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.9636683334440573,
+        "low": 0.9586896109084171,
+        "high": 0.9681021355398609,
+        "resamples": 1000
+      },
+      "brier": 0.07779494673013687,
+      "ece": 0.03518402547240257,
+      "threshold": 0.4433215260505676,
+      "confusion": {
+        "tp": 2273,
+        "fp": 303,
+        "fn": 227,
+        "tn": 2197
+      },
+      "accuracy": 0.894,
+      "precision": 0.8823757763975155,
+      "recall": 0.9092,
+      "specificity": 0.8788,
+      "f1": 0.8955870764381403,
+      "mean_gate_weight": {
+        "ecg": 0.5258349180221558,
+        "clinical": 0.47416508197784424
+      }
+    },
+    "ecg": {
+      "auroc": {
+        "estimate": 0.93982176,
+        "low": 0.9335287800545183,
+        "high": 0.9459062232623529,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.9471796876894406,
+        "low": 0.9408343221822665,
+        "high": 0.9530037526694345,
+        "resamples": 1000
+      },
+      "brier": 0.10032487660646439,
+      "ece": 0.06853362812995911,
+      "threshold": 0.4565000832080841,
+      "confusion": {
+        "tp": 2156,
+        "fp": 302,
+        "fn": 344,
+        "tn": 2198
+      },
+      "accuracy": 0.8708,
+      "precision": 0.8771358828315704,
+      "recall": 0.8624,
+      "specificity": 0.8792,
+      "f1": 0.8697055264219443,
+      "mean_gate_weight": {
+        "ecg": 1.0
+      }
+    },
+    "mri+clinical": {
+      "auroc": {
+        "estimate": 0.8941984,
+        "low": 0.8857036669474398,
+        "high": 0.902611615249774,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.8996703888483122,
+        "low": 0.8903949730653589,
+        "high": 0.9090485581170875,
+        "resamples": 1000
+      },
+      "brier": 0.1466505527496338,
+      "ece": 0.08452493867278102,
+      "threshold": 0.23919028043746948,
+      "confusion": {
+        "tp": 2298,
+        "fp": 935,
+        "fn": 202,
+        "tn": 1565
+      },
+      "accuracy": 0.7726,
+      "precision": 0.710794927312094,
+      "recall": 0.9192,
+      "specificity": 0.626,
+      "f1": 0.8016745159602302,
+      "mean_gate_weight": {
+        "mri": 0.5867075324058533,
+        "clinical": 0.41329246759414673
+      }
+    },
+    "mri": {
+      "auroc": {
+        "estimate": 0.8332094400000001,
+        "low": 0.8218014654006763,
+        "high": 0.8446846163246434,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.85415717578561,
+        "low": 0.842460650241613,
+        "high": 0.8664079334598328,
+        "resamples": 1000
+      },
+      "brier": 0.18883776664733887,
+      "ece": 0.127730949819088,
+      "threshold": 0.3398713171482086,
+      "confusion": {
+        "tp": 2082,
+        "fp": 868,
+        "fn": 418,
+        "tn": 1632
+      },
+      "accuracy": 0.7428,
+      "precision": 0.7057627118644068,
+      "recall": 0.8328,
+      "specificity": 0.6528,
+      "f1": 0.7640366972477064,
+      "mean_gate_weight": {
+        "mri": 1.0
+      }
+    },
+    "clinical": {
+      "auroc": {
+        "estimate": 0.82028672,
+        "low": 0.8086930878512063,
+        "high": 0.8318878335681826,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.7793786447853652,
+        "low": 0.7614218186060615,
+        "high": 0.7972384490563834,
+        "resamples": 1000
+      },
+      "brier": 0.17059390246868134,
+      "ece": 0.04723138653784991,
+      "threshold": 0.49404603242874146,
+      "confusion": {
+        "tp": 1922,
+        "fp": 629,
+        "fn": 578,
+        "tn": 1871
+      },
+      "accuracy": 0.7586,
+      "precision": 0.7534300274402195,
+      "recall": 0.7688,
+      "specificity": 0.7484,
+      "f1": 0.7610374183330033,
+      "mean_gate_weight": {
+        "clinical": 1.0
+      }
+    },
+    "ecg+mri+clinical (MRI: one frame only)": {
+      "auroc": {
+        "estimate": 0.9768747200000001,
+        "low": 0.9733623238241619,
+        "high": 0.9800587172958771,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.9780008753596862,
+        "low": 0.9743497985513432,
+        "high": 0.981263558311512,
+        "resamples": 1000
+      },
+      "brier": 0.059250425547361374,
+      "ece": 0.03668520450517535,
+      "threshold": 0.3969654440879822,
+      "confusion": {
+        "tp": 2366,
+        "fp": 258,
+        "fn": 134,
+        "tn": 2242
+      },
+      "accuracy": 0.9216,
+      "precision": 0.9016768292682927,
+      "recall": 0.9464,
+      "specificity": 0.8968,
+      "f1": 0.9234972677595629
+    },
+    "mri (MRI: one frame only)": {
+      "auroc": {
+        "estimate": 0.8401671999999999,
+        "low": 0.8292788851919014,
+        "high": 0.8511181502792649,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.8615140185170953,
+        "low": 0.8499182077128264,
+        "high": 0.8743579614392505,
+        "resamples": 1000
+      },
+      "brier": 0.1762538105249405,
+      "ece": 0.12413830366134644,
+      "threshold": 0.5796972513198853,
+      "confusion": {
+        "tp": 1500,
+        "fp": 140,
+        "fn": 1000,
+        "tn": 2360
+      },
+      "accuracy": 0.772,
+      "precision": 0.9146341463414634,
+      "recall": 0.6,
+      "specificity": 0.944,
+      "f1": 0.7246376811594203
+    },
+    "baseline: mean of single-modality probabilities": {
+      "auroc": {
+        "estimate": 0.96581408,
+        "low": 0.9613379022590661,
+        "high": 0.9699856753430749,
+        "resamples": 1000
+      },
+      "auprc": {
+        "estimate": 0.9667662313138035,
+        "low": 0.9615728395524824,
+        "high": 0.9714659593485103,
+        "resamples": 1000
+      },
+      "brier": 0.10774657875299454,
+      "ece": 0.1730599202007055,
+      "threshold": 0.46944108605384827,
+      "confusion": {
+        "tp": 2373,
+        "fp": 422,
+        "fn": 127,
+        "tn": 2078
+      },
+      "accuracy": 0.8902,
+      "precision": 0.8490161001788908,
+      "recall": 0.9492,
+      "specificity": 0.8312,
+      "f1": 0.8963172804532578
+    }
+  },
+  "caveat": "Virtual patients join three different people with the same label; results measure how the network combines independent evidence, not clinical performance.",
+  "history": [
+    {
+      "epoch": 1,
+      "train_loss": 0.5147566394880414,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.981848,
+        "ecg+mri": 0.9605822222222222,
+        "ecg+clinical": 0.9673542222222222,
+        "ecg": 0.9291955555555557,
+        "mri+clinical": 0.9293515555555556,
+        "mri": 0.8154542222222223,
+        "clinical": 0.8778506666666667,
+        "baseline: sum of single readings": 0.9806693333333334
+      },
+      "val_mean": 0.9230909206349207
+    },
+    {
+      "epoch": 2,
+      "train_loss": 0.42050754581578076,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9853328888888888,
+        "ecg+mri": 0.9649164444444445,
+        "ecg+clinical": 0.9714004444444444,
+        "ecg": 0.9348093333333334,
+        "mri+clinical": 0.9404306666666666,
+        "mri": 0.8302657777777779,
+        "clinical": 0.884064,
+        "baseline: sum of single readings": 0.9859604444444444
+      },
+      "val_mean": 0.9301742222222222
+    },
+    {
+      "epoch": 3,
+      "train_loss": 0.3944600917166099,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9802679999999999,
+        "ecg+mri": 0.9598115555555556,
+        "ecg+clinical": 0.9715155555555555,
+        "ecg": 0.9367124444444443,
+        "mri+clinical": 0.9253595555555554,
+        "mri": 0.828584,
+        "clinical": 0.876856,
+        "baseline: sum of single readings": 0.9816897777777778
+      },
+      "val_mean": 0.9255867301587302
+    },
+    {
+      "epoch": 4,
+      "train_loss": 0.3688057370018214,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9806048888888887,
+        "ecg+mri": 0.958272888888889,
+        "ecg+clinical": 0.9739031111111112,
+        "ecg": 0.9345271111111112,
+        "mri+clinical": 0.9302675555555556,
+        "mri": 0.8341,
+        "clinical": 0.8885764444444446,
+        "baseline: sum of single readings": 0.9814151111111112
+      },
+      "val_mean": 0.9286074285714286
+    },
+    {
+      "epoch": 5,
+      "train_loss": 0.3513733536237851,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9816555555555555,
+        "ecg+mri": 0.961636888888889,
+        "ecg+clinical": 0.9741786666666666,
+        "ecg": 0.9382564444444444,
+        "mri+clinical": 0.932012888888889,
+        "mri": 0.8303822222222224,
+        "clinical": 0.8926791111111111,
+        "baseline: sum of single readings": 0.9831502222222223
+      },
+      "val_mean": 0.9301145396825395
+    },
+    {
+      "epoch": 6,
+      "train_loss": 0.34748019475955516,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9786657777777779,
+        "ecg+mri": 0.9587933333333334,
+        "ecg+clinical": 0.9744764444444445,
+        "ecg": 0.9395328888888889,
+        "mri+clinical": 0.9199057777777777,
+        "mri": 0.842652,
+        "clinical": 0.8921284444444444,
+        "baseline: sum of single readings": 0.9807973333333333
+      },
+      "val_mean": 0.9294506666666668
+    },
+    {
+      "epoch": 7,
+      "train_loss": 0.32880967983510345,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9811848888888889,
+        "ecg+mri": 0.9615426666666667,
+        "ecg+clinical": 0.9736982222222224,
+        "ecg": 0.9392604444444445,
+        "mri+clinical": 0.9294733333333333,
+        "mri": 0.8555688888888888,
+        "clinical": 0.8906702222222223,
+        "baseline: sum of single readings": 0.9812515555555555
+      },
+      "val_mean": 0.9330569523809523
+    },
+    {
+      "epoch": 8,
+      "train_loss": 0.3181239052210003,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9814386666666667,
+        "ecg+mri": 0.9622106666666667,
+        "ecg+clinical": 0.974212,
+        "ecg": 0.9378835555555555,
+        "mri+clinical": 0.9333657777777778,
+        "mri": 0.8545280000000001,
+        "clinical": 0.8921933333333334,
+        "baseline: sum of single readings": 0.9814968888888889
+      },
+      "val_mean": 0.9336902857142857
+    },
+    {
+      "epoch": 9,
+      "train_loss": 0.3164365749107674,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9734320000000001,
+        "ecg+mri": 0.9497079999999999,
+        "ecg+clinical": 0.9736906666666667,
+        "ecg": 0.9380524444444445,
+        "mri+clinical": 0.8960195555555555,
+        "mri": 0.8116008888888889,
+        "clinical": 0.8901515555555556,
+        "baseline: sum of single readings": 0.9727324444444444
+      },
+      "val_mean": 0.9189507301587302
+    },
+    {
+      "epoch": 10,
+      "train_loss": 0.31116265431046486,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9737102222222224,
+        "ecg+mri": 0.9511857777777777,
+        "ecg+clinical": 0.974176888888889,
+        "ecg": 0.9384293333333333,
+        "mri+clinical": 0.8990568888888889,
+        "mri": 0.8236693333333334,
+        "clinical": 0.890892888888889,
+        "baseline: sum of single readings": 0.9719888888888888
+      },
+      "val_mean": 0.9215887619047619
+    },
+    {
+      "epoch": 11,
+      "train_loss": 0.30768941959831864,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9749813333333333,
+        "ecg+mri": 0.9504208888888888,
+        "ecg+clinical": 0.9756471111111111,
+        "ecg": 0.9403471111111112,
+        "mri+clinical": 0.9038057777777778,
+        "mri": 0.8232079999999999,
+        "clinical": 0.8934511111111112,
+        "baseline: sum of single readings": 0.9732262222222222
+      },
+      "val_mean": 0.9231230476190476
+    },
+    {
+      "epoch": 12,
+      "train_loss": 0.2974659084575251,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9725982222222221,
+        "ecg+mri": 0.9467346666666667,
+        "ecg+clinical": 0.9741048888888889,
+        "ecg": 0.9378457777777778,
+        "mri+clinical": 0.8998857777777777,
+        "mri": 0.8328120000000001,
+        "clinical": 0.8871715555555556,
+        "baseline: sum of single readings": 0.9713288888888888
+      },
+      "val_mean": 0.9215932698412698
+    },
+    {
+      "epoch": 13,
+      "train_loss": 0.29304562136530876,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9766728888888888,
+        "ecg+mri": 0.9529662222222222,
+        "ecg+clinical": 0.9754946666666667,
+        "ecg": 0.9391555555555555,
+        "mri+clinical": 0.9141582222222223,
+        "mri": 0.8348697777777778,
+        "clinical": 0.8854986666666667,
+        "baseline: sum of single readings": 0.9740537777777778
+      },
+      "val_mean": 0.9255451428571428
+    },
+    {
+      "epoch": 14,
+      "train_loss": 0.29401796171441674,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9703595555555556,
+        "ecg+mri": 0.9495328888888889,
+        "ecg+clinical": 0.973616,
+        "ecg": 0.9393337777777778,
+        "mri+clinical": 0.8918786666666667,
+        "mri": 0.8170626666666666,
+        "clinical": 0.8838773333333332,
+        "baseline: sum of single readings": 0.9686484444444445
+      },
+      "val_mean": 0.9179515555555556
+    },
+    {
+      "epoch": 15,
+      "train_loss": 0.2864212170243263,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9698302222222223,
+        "ecg+mri": 0.94886,
+        "ecg+clinical": 0.9741724444444444,
+        "ecg": 0.9383817777777776,
+        "mri+clinical": 0.8902724444444445,
+        "mri": 0.8181142222222222,
+        "clinical": 0.8833964444444444,
+        "baseline: sum of single readings": 0.9705573333333333
+      },
+      "val_mean": 0.9175753650793651
+    },
+    {
+      "epoch": 16,
+      "train_loss": 0.28100905881728977,
+      "val_auroc": {
+        "ecg+mri+clinical": 0.9723382222222222,
+        "ecg+mri": 0.9487746666666668,
+        "ecg+clinical": 0.9742395555555555,
+        "ecg": 0.9381937777777777,
+        "mri+clinical": 0.8995457777777777,
+        "mri": 0.8153248888888889,
+        "clinical": 0.8865613333333333,
+        "baseline: sum of single readings": 0.9746466666666666
+      },
+      "val_mean": 0.9192826031746032
+    }
+  ],
+  "minutes": 1.2079698099999707
+}
