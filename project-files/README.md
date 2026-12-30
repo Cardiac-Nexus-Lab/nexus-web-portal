@@ -1,13 +1,13 @@
-# Older versions
+# Project files
 
-Earlier files from the project, kept for history. **The website does not use anything in this folder.** The current code is in [`frontend`](../frontend), [`backend`](../backend) and [`nexus-ai-engine`](../nexus-ai-engine).
+Supporting files from the development of Cardiac Nexus. The live website runs from [`frontend`](../frontend), [`backend`](../backend) and [`nexus-ai-engine`](../nexus-ai-engine), not from this folder.
 
 | Item | What it is |
 | --- | --- |
-| `cardiac-nexus-frontend` | Earlier copy of the React website |
-| `backend` | Earlier copy of the FastAPI server |
+| `cardiac-nexus-frontend` | First React website |
+| `backend` | First FastAPI server |
 | `README-first-version.md` | README from the first demo, written before the trained models were added |
-| `engine-local-changes-2026-10-26` and `.patch` | Earlier edits to the AI engine |
+| `engine-local-changes-2026-10-26` and `.patch` | AI engine edits from October 2026 |
 | `_training` | Training logs, helper scripts and the UCI Heart Disease data files |
 | `cardio_nexus_ecg_mi_baseline (1).pt` | First ECG baseline model |
 | `Start-Cardiac-Nexus.bat` | Starts the backend on the development computer |
