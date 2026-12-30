@@ -1,0 +1,9 @@
+All 600 ACDC files already present.
+Reusing pooled cache: D:\MainProject\MajorProject\nexus-ai-engine\data\pooled_edes_192.npz
+training on 180 patients (100 ACDC, 80 M&Ms)
+acdc test, ACDC + M&Ms, indexed: 38/50 expert, 39/50 model masks; called 39 at 0.8717948717948718
+acdc test, deployed (ACDC only): 46/50 expert, 43/50 model masks; called 50 at 0.86
+mnms test, ACDC + M&Ms, indexed: 26/43 expert, 30/43 model masks; called 28 at 0.75
+mnms test, deployed (ACDC only): 25/43 expert, 25/43 model masks; called 43 at 0.5813953488372093
+Wrote D:\MainProject\MajorProject\nexus-ai-engine\results\mri_diagnosis_indexed in 7.3 min
+RUN_FINISHED_OK  

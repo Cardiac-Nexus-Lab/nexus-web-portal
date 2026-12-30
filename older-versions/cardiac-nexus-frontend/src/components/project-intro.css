@@ -1,0 +1,91 @@
+/* PROJECT INTRO — a compact band with the guide and team, top of the landing page */
+
+.pi {
+  --p: 0;
+  padding: 34px 20px 38px;
+  background:
+    radial-gradient(ellipse 50% 70% at 50% 20%, rgba(13, 116, 130, 0.06), transparent 70%),
+    #ffffff;
+  border-bottom: 1px solid #e6eef0;
+  overflow: hidden;
+}
+/* Scrolling away lifts and fades the band, handing over to the hero */
+.pi-inner {
+  width: min(980px, 100%);
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  opacity: calc(1 - var(--p) * 1.15);
+  transform: translateY(calc(var(--p) * -40px));
+}
+
+.pi-eyebrow {
+  margin: 0 0 6px;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+  color: #0d7482;
+}
+.pi-guide {
+  font-size: clamp(24px, 2.6vw, 32px);
+  letter-spacing: -0.6px;
+  line-height: 1.15;
+  color: #102d42;
+}
+.pi-role { margin: 4px 0 0; font-size: 15px; font-weight: 600; color: #1a4458; }
+.pi-role > span[aria-hidden] { margin: 0 6px; color: #9fb3bd; }
+.pi-dept { font-weight: 400; color: #66808f; }
+
+.pi-team-label { margin-top: 22px; }
+
+.pi-list {
+  list-style: none;
+  margin: 4px 0 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.pi-list li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  grid-template-rows: auto auto;
+  column-gap: 10px;
+  row-gap: 4px;
+  align-items: center;
+  padding: 10px 14px;
+  border-radius: 12px;
+  background: #fff;
+  border: 1px solid #e1ecee;
+  box-shadow: 0 4px 14px rgba(16, 45, 66, 0.05);
+  text-align: left;
+  transition: border-color 0.3s, box-shadow 0.3s, transform 0.3s;
+}
+.pi-list li:hover { border-color: #9fd3d8; box-shadow: 0 8px 20px rgba(13, 116, 130, 0.1); transform: translateY(-2px); }
+.pi-num { grid-row: 1 / 3; font: 800 13px var(--font-heading); color: #0d7482; letter-spacing: 1px; }
+.pi-name { font: 700 15px var(--font-heading); color: #102d42; white-space: nowrap; }
+.pi-usn {
+  justify-self: start;
+  font: 600 11px ui-monospace, SFMono-Regular, Menlo, monospace;
+  letter-spacing: 1px;
+  color: #0b5f6b;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #eef6f7;
+}
+
+/* Lines arrive one at a time, as on the team page */
+.pi-in { animation: pi-rise 0.8s var(--d, 0s) cubic-bezier(0.2, 0.7, 0.2, 1) both; }
+@keyframes pi-rise {
+  from { opacity: 0; transform: translateY(14px); filter: blur(5px); }
+  to { opacity: 1; transform: none; filter: none; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .pi-in { animation: none; }
+  .pi-inner { opacity: 1; transform: none; }
+}

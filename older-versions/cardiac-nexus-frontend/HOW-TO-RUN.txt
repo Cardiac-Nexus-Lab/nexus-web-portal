@@ -1,0 +1,29 @@
+CARDIAC NEXUS FRONTEND - how to run on Windows
+==============================================
+
+1. Install Node.js (LTS version) from https://nodejs.org
+   Restart the computer after installing.
+
+2. Unzip this folder somewhere simple, e.g. C:\cardiac-nexus-frontend
+
+3. Open the folder, click the address bar, type  cmd  and press Enter.
+   A black Command Prompt window opens inside the folder.
+
+4. Install the packages (first time only, needs internet, takes 1-2 minutes):
+
+       npm install
+
+5. Start the site:
+
+       npm run dev
+
+6. Open the link it prints, usually  http://localhost:5173
+
+Keep the Command Prompt window open while using the site.
+Press Ctrl + C in that window to stop it.
+
+Notes
+- node_modules is not included on purpose: it contains computer-specific
+  files and "npm install" creates the right ones for Windows.
+- Sign-in needs internet (it uses Firebase, configured in the .env file).
+- "Start analysis" shows "service unavailable" because there is no backend yet.

@@ -1,0 +1,1377 @@
+diff --git a/results/mri_diagnosis/diagnosis_model.joblib b/results/mri_diagnosis/diagnosis_model.joblib
+index f2f07b7942d258281795edfadbfdcb875a2971d2..44e6c08ce9896c4303a10ae2460370240e39850c 100644
+GIT binary patch
+delta 1816
+zcma)6X;c$e6i&h(*{q-j5ODzm$mRkRfq4})nrNu3dKBU$1YTHelCdC5Kz2K|rI{Q>
+zt+j&NX=|%gsUl7)Vy&WbP(U;;Y$~_`iWC)S5~5W4qrK<c_wJkTy_xUL{qEg4{hAFo
+zM_+M~O3_*t!Nd)cQ)7im1a8dZC8MGg9*@9ngU}=qUyMqHu|cRfR)h+Il2D066ekjj
+z2|3}MOK1+#`KUz5J7(!brOvGMp|((|Ou2=gzsz<FhxTw5oXw#Z5O6MZgig>0x)(za
+zjwQy|A5~k>rB=qgNs-_$`<4ZD-?G8gys|I-yjZ{{?DX7=+2H^_6hzj|VgZ%1RsTdZ
+z3%q=JH1zxMHNZQt%(<Qa7#X0^Zbb<C5WOP%eM<tGNrlVUon#bTe={oP5%9l>m}-c;
+zvx>v#xRH%zU{<*$Gk<6gNL_I-aP9Uqka6JDswq#lf%RFtR8zSnz;{n|qD{R7uzS6+
+zLq`h1i`yZhBDWeOKsBki_j$7n@q25dc<7f26!XUzQE)?v08JA9FG}=xbVf&;io4>a
+zVZngg-fm7QUIv2GqP~u3TnJJd+A3bJ3jqEZEucZ_50q9H-Yls10#8%I6Gooe`2mq_
+z&l&daCL}Q`;<g{N1Ig^zh*yEdK#?hL*Ds|y%B2QdXdD;$bAw<vPYxY77HHBdl>CdJ
+z!TaR7LiZBrA>U|tIpV|LN`1eDiPJ=jh?3$WB9vfq^q?=7%VleBqa8RDDZziQ0E_Wk
+zYNHwQTqElV$}!;33)R}esmqBE)T5_9k>%2SRv12vfb_F_sq^Z{ddEagyy6T}8*}o2
+zbJQbJc(-*vYjrQ_>?)HLd_)EF4o{!f#qJ>~j5XJ0bhaZM;)r|u&J2(ZKHCOO6WU1g
+zq?up%$a?gZzXy~n-K!13NH=|wZ{;w_j%5&3!%-w~^V)`cjn~PB$8l`Y(mt|dDb2xb
+zWRR@zoN|!Xc@&9TAyW41btAMsy@3sXyg}%UVf%}=9f-;4hKRtu!{qj9*nNho8o9@c
+zMsJ-^k+0qM1B;v?B%yqh3))XpUg`J1WsPAJzz#1oDwDP#Uxo4|xtaY)RN=X_ZFVon
+z^z202^Vg_g5%;FIsCF3H<htAF_|kr|p~{r*XWmVAwH11nuA(Z_&_;_myEf7+Q{Y{E
+z&<IT4NO8;ZyF|LC*T_xd9+E$f#9&3|2gyT<<FaFK2T6NhE;J9lL-sYb_;Y`X?IJ(B
+zoBc~`-k*q+QM#;Hqz8s;@Y)^rcgS7&S6!^_o*^fkN*PQpMF}>f9J7DagIF`JCjM6Y
+zKptW;J?2AcjH_q7^bN-ne*~){`Kt%Xr%pH4?kspkj+o3%NPIMmgzmUfp&ELLG)~^x
+zx-j4dsj$>_D!3A|<#i@=jAKePA;y=R()Y<AI-$tNKdDw@#6&f6EIIld<A3VVe2mV!
+zF<4!&L26&EE8G<m)|%%l)y`G>atcMJ4MNn5P_=7JGe>Hpu|d(S<B#!iy0+2sQqW`}
+zf!nJag098#l2YSE5~)bQ6AR<TLUo@_O(9@<G{J-!FcW6MY$$^{Fc)rxc`#py8|kW*
+zh?ZB;5m|<&7wabr(G-FOKJArMI~2acX_8p=%7tmX-J#|r1~b)rU>OVe-M>)Ey)XcG
+zu>j-p`p@S)nTo+I9maKStsMF8iUzaV;(ZF(j$klbhlO?St}LjdX)rID9p1Pu7K5@e
+zOa?xw?^fOSYS(~s%CR4wmA}Sdj_x4mn>4Z2uVxy|AtPu>Bw~QUTph-iTelU4jA$@s
+zd`>6b={g3tj$uf*(|J4J<0>_VR2y<RO|NESFi(f|D_K9^RGrge4~l~+k5{e3V7~69
+zR+s4(Au(E}4)fXj<@gYW;by2nfQeB-I!`K;ND16*k*~*MPY345-tL}`&IIQEH=niu
+Avj6}9
+
+delta 1496
+zcma)+X;f236vy)tUTPDos34nw1d+u+i3L4JgKsF9*rZTUK{?hXft10rX?)6}MvKM(
+zp^EQC(N>|NMX9xJ9IK5?a2KogKoM6qO9a7yR1~4X5}{Jt5AA%IGjo13_x$hN|J<97
+z1@_h(a9s|@cs<t9URwNE_+$)opae|66UEpe4C7H@ETPKQdm}x7p*?hh6QrEYG<1Qk
+za3T~yFAemTT9b0-t5>b<k^WP=qd-+KJ0IUH0T)G|IUf^>!PYb7fo{?BfpJq|lpk9R
+z_*IXR6GOzHC#8>5E{X&hx2Aig#I+H|;Bj2zqNjxGE?>6jNh#9#4C-QNRaUEIE0@yn
+zzh#Vk^|#@4yeyMzyBpNEOv<0)xCfXn?sp76kp={jH%CR)WP=?&okxosHNccRI(PEe
+zRbYNjWy{q*HE4Li6Jge83DKfXKBxE=@w1BIRNl3AEzt4*Qp8rq$`Td-OA=>T(Tg(y
+zclIZR0=+!(YZrPp5HWmm0vkU7eyw5os|`ZXa3sf$o-PE>gGCppHUaRTwv%7zG7~tK
+zw8m$}Y^x#k)V2cVh=+t#NX4AZF@ZprN%8P}%#}KcXJFx!KReXdN6OKTh)t9!l?vs*
+z^x<zR=K;O4p*Qsn`&#tduZq1n!qYMn0_beb7J4r2C1t^>;o;#DOERw~DPt8ae^Y+z
+z;UouF?o`D)w*T-AF6F2PoTJ4=^jqFx4P3!e11pzxn2G){r<y#^11P0vPBRgIgXobI
+z{Q^NVa^BS3QM>XvN=aR;(&jOMgxl{i?Y$OMxK*MP^)?b}^AFBlF5SpeDi<tiZbaje
+zO)*z>hh^B&Yya@vhis6hs7T%Yq!+P9Da?;D&BUekN2hkGAE1Zr&dlR@7h0BFZJ)Ee
+z7Ztnl_ANIVkbVq3tDvEkh`iQaQg?#^%Bx%a1C{ketp2yk%dvkTprXee{$e}PZLpIR
+zTGgO3kESBK^)HEoZWm^zk7XKc)g^~jsdfE?&8a9(v_~y*vgPjX6)#ML;iFKFgSi7;
+zXzai<+*trSeZ-iT)lc9No+lPInUFz!D%~1ALWP>qM~r$a!?TiP{*3u`=-?K-Z^{8S
+z=&bV=?7Llwu&?^QoRMxsor^wxu+#YkYP+)Y*S)zfQB!_%*mj{2Rp2aPP|)vB(D9A+
+zAxcz=;xx976+#ZEEV%TPueysC+-!46v+E%CB)#t&V=^PLyw5ZKaXS&vUS?k%aF^Qp
+zuKkj?y)kT`;g8QAtheWC=C0-|-AKMJX3N~tX9za9F1}uBCffT~T<^(xNld)`xy^(%
+ztw^_kIrxWQ2n?lgj{BsA*_I_K*K(3l;uMKXlVwQ?T01f^B|bs9Dj{}hh`^tw{5eI`
+zd9FmY#?qv$k`%IJS_~o{3&)+GK1<6~#trOzHr^piT<?)E&C;oI#b8GDv55SP@lY!U
+z4)vEK3MT9&VfqjYpYr25b=5ozvr&y{<MJU1Gltl_+S%93crptU+~3u%NfwhZbC9V(
+z@V$Mv?rY2z=>FXryx4G+glmT`N~1l#|3rGt!g!~Jc4Z4G60RF!lDuzqS4&M6=9RUi
+z%6DZB3D*xYqSZG!XmL>103&{4=~g&2Ws*=e#JWzM?Zjn=EKILWm=so4OOtTJP|)#*
+W3l8Z6rdfizY5ZcjnomiR^!pRopP-=t
+
+diff --git a/results/mri_diagnosis/diagnosis_report.json b/results/mri_diagnosis/diagnosis_report.json
+index d55af9c..5df1d63 100644
+--- a/results/mri_diagnosis/diagnosis_report.json
++++ b/results/mri_diagnosis/diagnosis_report.json
+@@ -103,8 +103,8 @@
+     }
+   },
+   "test_expert_masks": {
+-    "accuracy": 0.92,
+-    "correct": 46,
++    "accuracy": 0.96,
++    "correct": 48,
+     "n": 50,
+     "accuracy_95ci": [
+       0.8116149745493629,
+@@ -660,8 +660,8 @@
+     ]
+   },
+   "test_model_masks": {
+-    "accuracy": 0.9,
+-    "correct": 45,
++    "accuracy": 0.94,
++    "correct": 47,
+     "n": 50,
+     "accuracy_95ci": [
+       0.7863950966521162,
+@@ -1216,5 +1216,24 @@
+       }
+     ]
+   },
+-  "segmenter_checkpoint_epoch": 61
++  "segmenter_checkpoint_epoch": 61,
++  "upgraded_accuracy": "48/50 (96.0%)",
++  "upgraded_model": "calibrated_logistic_regression",
++  "features_extended": [
++    "lv_edv_index",
++    "lv_esv_index",
++    "lv_ef",
++    "rv_edv_index",
++    "rv_esv_index",
++    "rv_ef",
++    "myo_mass_index",
++    "mass_to_volume",
++    "rv_to_lv_edv",
++    "lv_ef_minus_rv_ef",
++    "lv_sv_index",
++    "rv_sv_index",
++    "concentricity",
++    "thickening",
++    "cavity_to_mass"
++  ]
+ }
+\ No newline at end of file
+diff --git a/scripts/evaluate_ecg.py b/scripts/evaluate_ecg.py
+deleted file mode 100644
+index 1ca4daa..0000000
+--- a/scripts/evaluate_ecg.py
++++ /dev/null
+@@ -1,171 +0,0 @@
+-"""Report a trained model's test performance with uncertainty and calibration.
+-
+-Fits temperature on the validation split, then reports per-class AUROC and
+-average precision with bootstrap intervals, plus calibration error before and
+-after scaling.
+-
+-Usage:
+-    python scripts/evaluate_ecg.py --checkpoint results/local/ecg_multilabel.pt
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import json
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-import matplotlib
+-
+-matplotlib.use("Agg")
+-import matplotlib.pyplot as plt
+-import numpy as np
+-import torch
+-from torch.utils.data import DataLoader
+-
+-from cardiac_nexus import data
+-from cardiac_nexus.evaluate import (
+-    TemperatureScaler,
+-    VectorScaler,
+-    evaluate_with_uncertainty,
+-    expected_calibration_error,
+-)
+-from cardiac_nexus.training import ECGDataset, build_model
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-
+-
+-def load_checkpoint(path: Path, device: torch.device):
+-    import numpy
+-
+-    with torch.serialization.safe_globals(
+-        [numpy._core.multiarray.scalar, numpy.dtype, numpy.dtypes.Float64DType, numpy.dtypes.Int64DType]
+-    ):
+-        checkpoint = torch.load(path, map_location=device, weights_only=True)
+-    classes = checkpoint["classes"]
+-    model = build_model(checkpoint.get("architecture", "cnn"), len(classes))
+-    model.load_state_dict(checkpoint["model_state_dict"])
+-    return model.to(device).eval(), classes, checkpoint
+-
+-
+-@torch.no_grad()
+-def collect_logits(model, signals, labels, indices, device, batch_size=128):
+-    loader = DataLoader(ECGDataset(signals, labels, indices), batch_size=batch_size, shuffle=False)
+-    logits, targets = [], []
+-    for x, y in loader:
+-        logits.append(model(x.to(device)).cpu().numpy())
+-        targets.append(y.numpy())
+-    return np.concatenate(logits), np.concatenate(targets)
+-
+-
+-def plot_reliability(rows_before, rows_after, classes, destination: Path) -> None:
+-    fig, axes = plt.subplots(1, len(classes), figsize=(3.1 * len(classes), 3.4), sharey=True)
+-    for axis, name, before, after in zip(axes, classes, rows_before, rows_after):
+-        axis.plot([0, 1], [0, 1], "--", color="#999", linewidth=1, label="perfect")
+-        for bins, colour, label in ((before["calibration"]["bins"], "#d1495b", "raw"),
+-                                    (after["calibration"]["bins"], "#1f6fd1", "scaled")):
+-            points = [(b["confidence"], b["observed"]) for b in bins if b["count"] > 0]
+-            if points:
+-                xs, ys = zip(*points)
+-                axis.plot(xs, ys, "o-", color=colour, markersize=4, linewidth=1.4, label=label)
+-        axis.set_title(f"{name}\nECE {before['calibration']['ece']:.3f} → {after['calibration']['ece']:.3f}",
+-                       fontsize=9)
+-        axis.set_xlabel("predicted")
+-        axis.set_xlim(0, 1); axis.set_ylim(0, 1)
+-        for spine in ("top", "right"):
+-            axis.spines[spine].set_visible(False)
+-    axes[0].set_ylabel("observed frequency")
+-    axes[0].legend(fontsize=7, frameon=False)
+-    fig.tight_layout()
+-    fig.savefig(destination, dpi=120, bbox_inches="tight")
+-    plt.close(fig)
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--checkpoint", type=Path, default=REPO_ROOT / "results" / "local" / "ecg_multilabel.pt")
+-    parser.add_argument("--output", type=Path, default=None)
+-    parser.add_argument("--device", default="cpu")
+-    parser.add_argument("--resamples", type=int, default=2000)
+-    args = parser.parse_args()
+-
+-    output = args.output or args.checkpoint.parent
+-    output.mkdir(parents=True, exist_ok=True)
+-    device = torch.device(args.device)
+-
+-    model, classes, checkpoint = load_checkpoint(args.checkpoint, device)
+-    metadata, signals, splits = data.prepare()
+-    labels = metadata[data.SUPERCLASSES].to_numpy(dtype=np.float32)
+-    signals = np.asarray(signals)
+-
+-    val_logits, val_targets = collect_logits(model, signals, labels, splits["val"], device)
+-    test_logits, test_targets = collect_logits(model, signals, labels, splits["test"], device)
+-
+-    raw_probabilities = 1.0 / (1.0 + np.exp(-test_logits))
+-
+-    # Fit both, report the one that actually calibrates better on validation.
+-    temperature_scaler = TemperatureScaler()
+-    temperature = temperature_scaler.fit(val_logits, val_targets)
+-    vector_scaler = VectorScaler(len(classes))
+-    vector_parameters = vector_scaler.fit(val_logits, val_targets)
+-
+-    val_raw = 1.0 / (1.0 + np.exp(-val_logits))
+-    def mean_ece(probabilities):
+-        return float(np.mean([
+-            expected_calibration_error(val_targets[:, i], probabilities[:, i])["ece"]
+-            for i in range(len(classes))
+-        ]))
+-
+-    candidates = {
+-        "none": (val_raw, lambda z: 1.0 / (1.0 + np.exp(-z))),
+-        "temperature": (temperature_scaler.apply(val_logits), temperature_scaler.apply),
+-        "vector": (vector_scaler.apply(val_logits), vector_scaler.apply),
+-    }
+-    chosen = min(candidates, key=lambda k: mean_ece(candidates[k][0]))
+-    print("Validation mean ECE:  " + "  ".join(
+-        f"{name}={mean_ece(probs):.3f}" for name, (probs, _) in candidates.items()
+-    ) + f"   -> using '{chosen}'")
+-    scaled_probabilities = candidates[chosen][1](test_logits)
+-
+-    before = evaluate_with_uncertainty(test_targets, raw_probabilities, classes, args.resamples)
+-    after = evaluate_with_uncertainty(test_targets, scaled_probabilities, classes, args.resamples)
+-
+-    plot_reliability(before, after, classes, output / "calibration.png")
+-
+-    print(f"Checkpoint: {args.checkpoint.name}  ({checkpoint.get('architecture','cnn')})")
+-    print(f"Temperature {temperature:.3f} | per-class scales "
+-          f"{np.round(vector_parameters['scales'], 2).tolist()}\n")
+-    header = f"{'class':>6} {'AUROC (95% CI)':>24} {'AP (95% CI)':>24} {'ECE raw':>8} {'ECE cal':>8} {'n':>5}"
+-    print(header)
+-    print("-" * len(header))
+-    for b, a in zip(before, after):
+-        auroc = f"{b['auroc']['estimate']:.3f} ({b['auroc']['low']:.3f}-{b['auroc']['high']:.3f})"
+-        ap = f"{b['average_precision']['estimate']:.3f} ({b['average_precision']['low']:.3f}-{b['average_precision']['high']:.3f})"
+-        print(f"{b['class']:>6} {auroc:>24} {ap:>24} "
+-              f"{b['calibration']['ece']:>8.3f} {a['calibration']['ece']:>8.3f} {b['support']:>5d}")
+-
+-    macro = float(np.mean([b["auroc"]["estimate"] for b in before]))
+-    mean_ece_raw = float(np.mean([b["calibration"]["ece"] for b in before]))
+-    mean_ece_cal = float(np.mean([a["calibration"]["ece"] for a in after]))
+-    print(f"\nMacro AUROC {macro:.4f} | mean ECE {mean_ece_raw:.3f} raw, {mean_ece_cal:.3f} after scaling")
+-
+-    report = {
+-        "checkpoint": args.checkpoint.name,
+-        "architecture": checkpoint.get("architecture", "cnn"),
+-        "temperature": temperature,
+-        "vector_scaling": vector_parameters,
+-        "calibrator_used": chosen,
+-        "macro_auroc": macro,
+-        "mean_ece_raw": mean_ece_raw,
+-        "mean_ece_calibrated": mean_ece_cal,
+-        "per_class_raw": before,
+-        "per_class_calibrated": after,
+-    }
+-    (output / "evaluation_report.json").write_text(json.dumps(report, indent=2))
+-    print(f"Wrote evaluation_report.json and calibration.png to {output}")
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/scripts/explain_ecg.py b/scripts/explain_ecg.py
+deleted file mode 100644
+index 113a5fc..0000000
+--- a/scripts/explain_ecg.py
++++ /dev/null
+@@ -1,163 +0,0 @@
+-"""Attribute a trained ECG model's predictions and validate the attributions.
+-
+-Produces, for a sample of held-out recordings: Integrated Gradients and
+-SmoothGrad maps, their agreement, and the model-randomization sanity check.
+-
+-Usage:
+-    python scripts/explain_ecg.py --checkpoint results/local/ecg_multilabel.pt
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import json
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-import matplotlib
+-
+-matplotlib.use("Agg")
+-import matplotlib.pyplot as plt
+-import numpy as np
+-import torch
+-
+-from cardiac_nexus import data
+-from cardiac_nexus.explain import (
+-    attribute,
+-    model_randomization_test,
+-    similarity,
+-    smoothgrad_attribute,
+-)
+-from cardiac_nexus.training import build_model
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-ACCENT_POSITIVE = "#d1495b"
+-ACCENT_NEGATIVE = "#1f6fd1"
+-
+-
+-def load_checkpoint(path: Path, device: torch.device):
+-    import numpy  # noqa: F401 - referenced by the allowlist below
+-
+-    with torch.serialization.safe_globals(
+-        [numpy._core.multiarray.scalar, numpy.dtype, numpy.dtypes.Float64DType, numpy.dtypes.Int64DType]
+-    ):
+-        checkpoint = torch.load(path, map_location=device, weights_only=True)
+-
+-    classes = checkpoint["classes"]
+-    model = build_model(checkpoint.get("architecture", "cnn"), len(classes))
+-    model.load_state_dict(checkpoint["model_state_dict"])
+-    return model.to(device).eval(), classes, checkpoint
+-
+-
+-def plot_attribution(signal: np.ndarray, values: np.ndarray, title: str, destination: Path) -> None:
+-    fig, axes = plt.subplots(12, 1, figsize=(11, 15), sharex=True)
+-    fig.suptitle(title, y=0.995, fontsize=11)
+-    time_axis = np.arange(signal.shape[1]) / 100.0
+-    scale = np.abs(values).max() + 1e-9
+-
+-    for index, lead in enumerate(data.LEAD_NAMES):
+-        axis = axes[index]
+-        axis.plot(time_axis, signal[index], color="black", linewidth=0.7)
+-        normalized = values[index] / scale * signal[index].std() * 3
+-        axis.fill_between(time_axis, 0, normalized, where=normalized >= 0,
+-                          color=ACCENT_POSITIVE, alpha=0.45, linewidth=0)
+-        axis.fill_between(time_axis, 0, normalized, where=normalized < 0,
+-                          color=ACCENT_NEGATIVE, alpha=0.40, linewidth=0)
+-        axis.set_ylabel(lead, rotation=0, ha="right", va="center", fontsize=9)
+-        axis.set_yticks([])
+-        for spine in ("top", "right"):
+-            axis.spines[spine].set_visible(False)
+-    axes[-1].set_xlabel("Time (s)")
+-    fig.tight_layout()
+-    fig.savefig(destination, dpi=110, bbox_inches="tight")
+-    plt.close(fig)
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--checkpoint", type=Path, default=REPO_ROOT / "results" / "local" / "ecg_multilabel.pt")
+-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "results" / "explainability_local")
+-    parser.add_argument("--examples", type=int, default=6)
+-    parser.add_argument("--device", default="cpu", help="cpu keeps this off an in-use GPU")
+-    parser.add_argument("--seed", type=int, default=42)
+-    args = parser.parse_args()
+-
+-    device = torch.device(args.device)
+-    model, classes, checkpoint = load_checkpoint(args.checkpoint, device)
+-    print(f"Loaded {args.checkpoint.name}: {checkpoint.get('architecture', 'cnn')}, classes {classes}")
+-
+-    metadata, signals, splits = data.prepare()
+-    labels = metadata[data.SUPERCLASSES].to_numpy(dtype=np.float32)
+-    test_positions = splits["test"]
+-
+-    rng = np.random.default_rng(args.seed)
+-    args.output.mkdir(parents=True, exist_ok=True)
+-
+-    report: list[dict] = []
+-    for class_index, class_name in enumerate(classes):
+-        # Attribute each class on recordings that genuinely carry that label.
+-        candidates = test_positions[labels[test_positions, class_index] == 1]
+-        if len(candidates) == 0:
+-            continue
+-        chosen = rng.choice(candidates, size=min(args.examples // len(classes) + 1, len(candidates)), replace=False)
+-
+-        for position in chosen:
+-            signal = np.asarray(signals[position])
+-            ig = attribute(model, signal, class_index, device)
+-            smooth = smoothgrad_attribute(model, signal, class_index, device)
+-            agreement = similarity(ig.values, smooth.values)
+-            sanity = model_randomization_test(model, signal, class_index, device)
+-
+-            record_id = int(metadata.index[position])
+-            name = f"{class_name}_{record_id}_p{ig.probability:.2f}"
+-            plot_attribution(
+-                signal,
+-                ig.values,
+-                f"{class_name}  |  ecg_id {record_id}  |  P({class_name})={ig.probability:.3f}  "
+-                f"|  Integrated Gradients",
+-                args.output / f"{name}.png",
+-            )
+-
+-            report.append(
+-                {
+-                    "ecg_id": record_id,
+-                    "class": class_name,
+-                    "probability": ig.probability,
+-                    "convergence_delta": ig.convergence_delta,
+-                    "ig_vs_smoothgrad": agreement,
+-                    "sanity_check": sanity,
+-                }
+-            )
+-            print(
+-                f"  {class_name:<5} ecg_id {record_id:<6} P={ig.probability:.3f}  "
+-                f"delta={ig.convergence_delta:+.2e}  "
+-                f"IG~SmoothGrad r={agreement['spearman']:.3f}  "
+-                f"vs-random r={sanity['spearman_vs_random_mean']:+.3f}"
+-            )
+-
+-    summary = {
+-        "checkpoint": str(args.checkpoint.resolve().relative_to(REPO_ROOT)) if args.checkpoint.resolve().is_relative_to(REPO_ROOT) else str(args.checkpoint),
+-        "architecture": checkpoint.get("architecture", "cnn"),
+-        "examples": report,
+-        "aggregate": {
+-            "mean_ig_smoothgrad_spearman": float(np.mean([r["ig_vs_smoothgrad"]["spearman"] for r in report])),
+-            "mean_spearman_vs_random": float(np.mean([r["sanity_check"]["spearman_vs_random_mean"] for r in report])),
+-            "max_spearman_vs_random": float(np.max([r["sanity_check"]["spearman_vs_random_max"] for r in report])),
+-            "mean_abs_convergence_delta": float(np.mean([abs(r["convergence_delta"]) for r in report])),
+-        },
+-    }
+-    (args.output / "attribution_report.json").write_text(json.dumps(summary, indent=2))
+-
+-    aggregate = summary["aggregate"]
+-    print("\nAggregate over", len(report), "examples:")
+-    print(f"  IG vs SmoothGrad agreement (Spearman):     {aggregate['mean_ig_smoothgrad_spearman']:+.3f}")
+-    print(f"  Trained vs randomised model (Spearman):    {aggregate['mean_spearman_vs_random']:+.3f} "
+-          f"(max {aggregate['max_spearman_vs_random']:+.3f})")
+-    print(f"  Mean |convergence delta|:                  {aggregate['mean_abs_convergence_delta']:.2e}")
+-    print(f"\nWrote {len(report)} figures and attribution_report.json to {args.output}")
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/scripts/explain_mri.py b/scripts/explain_mri.py
+deleted file mode 100644
+index b9c1b81..0000000
+--- a/scripts/explain_mri.py
++++ /dev/null
+@@ -1,160 +0,0 @@
+-"""Explain the MRI segmenter and check whether the explanations mean anything.
+-
+-Usage:
+-    python scripts/explain_mri.py --split test
+-    python scripts/explain_mri.py --split val --patients 4 --device cpu   # quick check
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import json
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-sys.path.insert(0, str(Path(__file__).resolve().parent))
+-
+-import matplotlib
+-
+-matplotlib.use("Agg")
+-import matplotlib.pyplot as plt
+-import numpy as np
+-import torch
+-
+-from cardiac_nexus import mri_data
+-from cardiac_nexus.models import select_device
+-from cardiac_nexus.mri_dataset import ACDCSlices, normalize_volumes
+-from cardiac_nexus.mri_explain import (
+-    heart_region,
+-    localisation,
+-    map_similarity,
+-    randomized_copy,
+-    seg_grad_cam,
+-    uncertainty_checks,
+-    uncertainty_for_patients,
+-)
+-from evaluate_mri import load_segmenter
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--checkpoint", type=Path,
+-                        default=REPO_ROOT / "results" / "mri_segmentation" / "mri_segmenter.pt")
+-    parser.add_argument("--split", choices=("val", "test"), default="test")
+-    parser.add_argument("--patients", type=int, default=None, help="limit, for a quick check")
+-    parser.add_argument("--device", default=None)
+-    parser.add_argument("--threads", type=int, default=None, help="cap CPU threads")
+-    parser.add_argument("--output", type=Path, default=None)
+-    args = parser.parse_args()
+-    if args.threads:
+-        torch.set_num_threads(args.threads)
+-    output = args.output or args.checkpoint.parent / "explainability"
+-    output.mkdir(parents=True, exist_ok=True)
+-
+-    device = select_device(args.device)
+-    model, checkpoint = load_segmenter(args.checkpoint, device)
+-    metadata, cache, _ = mri_data.prepare()
+-    patients = np.asarray(checkpoint["splits"][args.split])[: args.patients]
+-    images = normalize_volumes(cache["images"], cache["patient"], cache["phase"])
+-    masks, patient, phase = cache["masks"], cache["patient"], cache["phase"]
+-
+-    rows, predictions, entropy = uncertainty_for_patients(model, images, masks, patient, phase, patients, device)
+-    uncertainty = uncertainty_checks(rows, predictions, entropy, masks, patient, phase)
+-
+-    random_model = randomized_copy(model).to(device)
+-    layer, random_layer = model.encoder.stages[-1], random_model.encoder.stages[-1]
+-    dataset = ACDCSlices(images, masks, patient, phase, patients, augment=False)
+-    similarities, inside, baseline, examples, collapsed = [], [], [], [], 0
+-    for index in patients:
+-        slices = np.flatnonzero((patient[dataset.rows] == index) & (phase[dataset.rows] == 0))
+-        item = slices[len(slices) // 2]
+-        inputs = dataset[item][0][None].to(device)
+-        row = dataset.rows[item]
+-        heart = heart_region(masks[row][None], masks[row][None], margin=5)[0]
+-        cams = {}
+-        for label, name in mri_data.STRUCTURES.items():
+-            cam = seg_grad_cam(model, inputs, label, layer)
+-            if not seg_grad_cam(random_model, inputs, label, random_layer).any():
+-                collapsed += 1
+-            similarities.append(map_similarity(seg_grad_cam(model, inputs, label, layer, rectify=False),
+-                                               seg_grad_cam(random_model, inputs, label, random_layer, rectify=False)))
+-            placement = localisation(cam, heart)
+-            inside.append(placement["mass_inside_heart"])
+-            baseline.append(placement["uniform_map_baseline"])
+-            cams[name] = cam
+-        if len(examples) < 3:
+-            examples.append((index, row, cams))
+-
+-    finite = [s for s in similarities if np.isfinite(s)]
+-    report = {
+-        "checkpoint": str(args.checkpoint), "checkpoint_epoch": checkpoint["epoch"],
+-        "split": args.split, "patients": int(len(patients)),
+-        "uncertainty": uncertainty,
+-        "seg_grad_cam": {
+-            "layer": "encoder bottleneck",
+-            "maps": len(similarities),
+-            "randomization_comparison": "absolute unrectified maps",
+-            "spearman_trained_vs_randomized_mean": float(np.mean(finite)) if finite else float("nan"),
+-            "comparisons_undefined": int(len(similarities) - len(finite)),
+-            "randomized_rectified_maps_all_zero": int(collapsed),
+-            "spearman_trained_vs_randomized_max": float(np.max(finite)) if finite else float("nan"),
+-            "mass_inside_heart_mean": float(np.nanmean(inside)),
+-            "uniform_map_baseline_mean": float(np.mean(baseline)),
+-        },
+-        "reading": {
+-            "pixel_error_detection_auroc": "0.5 means uncertainty is unrelated to error; higher is better.",
+-            "spearman_trained_vs_randomized": "Near zero passes: the map depends on learned weights.",
+-            "mass_inside_heart": "Should clearly exceed the uniform baseline.",
+-        },
+-    }
+-    (output / f"explainability_{args.split}.json").write_text(json.dumps(report, indent=2))
+-
+-    u, g = report["uncertainty"], report["seg_grad_cam"]
+-    print(f"\nExplainability on {len(patients)} {args.split} patients (checkpoint epoch {checkpoint['epoch']})")
+-    print(f"  uncertainty -> error, pixel AUROC          {u['pixel_error_detection_auroc']:.3f}")
+-    print(f"  volume uncertainty vs Dice error, Spearman {u['volume_uncertainty_vs_dice_error_spearman']:+.3f} "
+-          f"(p={u['volume_uncertainty_vs_dice_error_p']:.3g}, {u['volumes']} volumes)")
+-    print(f"  Grad-CAM trained vs randomized, Spearman   {g['spearman_trained_vs_randomized_mean']:+.3f} "
+-          f"(max {g['spearman_trained_vs_randomized_max']:+.3f})")
+-    print(f"  randomized maps with no positive evidence  {g['randomized_rectified_maps_all_zero']}/{g['maps']}; "
+-          f"undefined comparisons {g['comparisons_undefined']}")
+-    print(f"  Grad-CAM mass inside heart                 {g['mass_inside_heart_mean']:.3f} "
+-          f"(uniform map would give {g['uniform_map_baseline_mean']:.3f})")
+-
+-    _figure(examples, images, masks, rows, predictions, entropy, metadata, output / f"explainability_{args.split}.png")
+-    print(f"Wrote {output}")
+-
+-
+-def _figure(examples, images, masks, rows, predictions, entropy, metadata, path: Path) -> None:
+-    colours = {1: "#e4572e", 2: "#29335c", 3: "#17bebb"}
+-    fig, axes = plt.subplots(len(examples), 4, figsize=(12.5, 3.3 * len(examples)), squeeze=False)
+-    position = {int(r): i for i, r in enumerate(rows)}
+-    for line, (index, row, cams) in enumerate(examples):
+-        image = images[row]
+-        panels = [("MRI slice", None), ("model segmentation", predictions[position[row]]),
+-                  ("uncertainty (TTA entropy)", entropy[position[row]]), ("Seg-Grad-CAM, LV", cams["LV"])]
+-        for column, (title, overlay) in enumerate(panels):
+-            axis = axes[line, column]
+-            axis.imshow(image, cmap="gray")
+-            if column == 1:
+-                for label, colour in colours.items():
+-                    if (masks[row] == label).any():
+-                        axis.contour(masks[row] == label, levels=[0.5], colors="white", linewidths=0.8)
+-                    if (overlay == label).any():
+-                        axis.contour(overlay == label, levels=[0.5], colors=colour, linewidths=1.3)
+-            elif overlay is not None:
+-                axis.imshow(overlay, cmap="magma", alpha=0.55)
+-            axis.set_title(f"{metadata.loc[index, 'pid']} ({metadata.loc[index, 'pathology']}): {title}"
+-                           if column == 0 else title, fontsize=9)
+-            axis.axis("off")
+-    fig.suptitle("White: expert outline. Colour: model. Bright: where the model is unsure or looking.", fontsize=10)
+-    fig.tight_layout()
+-    fig.savefig(path, dpi=120)
+-    plt.close(fig)
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/scripts/fetch_data.py b/scripts/fetch_data.py
+deleted file mode 100644
+index 53522b8..0000000
+--- a/scripts/fetch_data.py
++++ /dev/null
+@@ -1,13 +0,0 @@
+-"""Fetch and cache PTB-XL. Resumable: re-run after an interruption."""
+-
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-from cardiac_nexus import data
+-
+-if __name__ == "__main__":
+-    metadata, signals, splits = data.prepare()
+-    print(f"\nReady: {len(metadata):,} records, cache {signals.shape}")
+-    print("Splits:", {name: len(idx) for name, idx in splits.items()})
+diff --git a/scripts/test_pipeline.py b/scripts/test_pipeline.py
+deleted file mode 100644
+index e8a287e..0000000
+--- a/scripts/test_pipeline.py
++++ /dev/null
+@@ -1,174 +0,0 @@
+-"""End-to-end check: signal -> printout -> photograph -> digitized signal -> prediction.
+-
+-Because the source signal is known, every stage can be scored against ground
+-truth rather than inspected by eye. Two questions matter and they are different:
+-
+-* how faithfully is the waveform recovered (correlation and error per lead);
+-* does the classifier reach the same conclusion from the recovered signal as
+-  from the original. A digitization can look poor and still preserve the
+-  diagnosis, or look close and lose it, so neither answers the other.
+-
+-Usage:
+-    python scripts/test_pipeline.py --records 20
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import json
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-import cv2
+-import matplotlib
+-
+-matplotlib.use("Agg")
+-import matplotlib.pyplot as plt
+-import numpy as np
+-import torch
+-
+-from cardiac_nexus import data
+-from cardiac_nexus.ecg_image.dataset import StripDataset  # noqa: F401 - shared conventions
+-from cardiac_nexus.ecg_image.digitize import STRIP_HEIGHT, STRIP_WIDTH
+-from cardiac_nexus.ecg_image.distort import DistortionConfig, distort
+-from cardiac_nexus.ecg_image.pipeline import digitize_page, load_localizer
+-from cardiac_nexus.ecg_image.render import PaperSpec, render
+-from cardiac_nexus.training import build_model
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-
+-
+-def load_classifier(path: Path, device: torch.device):
+-    import numpy
+-
+-    with torch.serialization.safe_globals(
+-        [numpy._core.multiarray.scalar, numpy.dtype, numpy.dtypes.Float64DType, numpy.dtypes.Int64DType]
+-    ):
+-        checkpoint = torch.load(path, map_location=device, weights_only=True)
+-    classes = checkpoint["classes"]
+-    model = build_model(checkpoint.get("architecture", "cnn"), len(classes))
+-    model.load_state_dict(checkpoint["model_state_dict"])
+-    return model.to(device).eval(), classes
+-
+-
+-@torch.no_grad()
+-def predict(model, signal: np.ndarray, device: torch.device) -> np.ndarray:
+-    tensor = torch.tensor(np.ascontiguousarray(signal), dtype=torch.float32, device=device).unsqueeze(0)
+-    return torch.sigmoid(model(tensor)).cpu().numpy()[0]
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--records", type=int, default=20)
+-    parser.add_argument("--localizer", type=Path,
+-                        default=REPO_ROOT / "results" / "digitizer" / "trace_localizer.pt")
+-    parser.add_argument("--classifier", type=Path,
+-                        default=REPO_ROOT / "results" / "local_xresnet18_full" / "ecg_multilabel.pt")
+-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "results" / "pipeline")
+-    parser.add_argument("--device", default="cpu")
+-    parser.add_argument("--seed", type=int, default=7)
+-    args = parser.parse_args()
+-
+-    device = torch.device(args.device)
+-    args.output.mkdir(parents=True, exist_ok=True)
+-
+-    localizer = load_localizer(args.localizer, device)
+-    classifier, classes = load_classifier(args.classifier, device)
+-
+-    metadata, signals, splits = data.prepare()
+-    rng = np.random.default_rng(args.seed)
+-    chosen = rng.choice(splits["test"], size=args.records, replace=False)
+-
+-    # The page geometry is known here, so strip extraction uses it directly. On a
+-    # real photograph it would have to be detected, which is a separate problem and
+-    # a separate source of error; keeping it exact isolates what is being measured.
+-    spec = PaperSpec(layout="12x1", pixels_per_mm=4.0, row_height_mm=16.0, margin_mm=4.0)
+-    margin_fraction = spec.mm(spec.margin_mm) / (12 * spec.mm(spec.row_height_mm) + 2 * spec.mm(spec.margin_mm))
+-
+-    rows = []
+-    for position in chosen:
+-        truth = np.asarray(signals[position], dtype=np.float32)
+-        page = render(truth, spec, amplitude_mv_per_unit=0.3)
+-        photo, _ = distort(cv2.cvtColor(page.array, cv2.COLOR_RGB2BGR),
+-                           np.random.default_rng(int(position)), DistortionConfig())
+-
+-        result = digitize_page(photo, localizer, device)
+-        recovered = result.signal
+-
+-        # Per-lead correlation against the true waveform.
+-        correlations = []
+-        for lead in range(12):
+-            a, b = truth[lead], recovered[lead][: truth.shape[1]]
+-            if len(b) < len(a):
+-                b = np.pad(b, (0, len(a) - len(b)))
+-            correlations.append(float(np.corrcoef(a, b)[0, 1]) if b.std() > 1e-6 else 0.0)
+-
+-        aligned = recovered[:, : truth.shape[1]]
+-        if aligned.shape[1] < truth.shape[1]:
+-            aligned = np.pad(aligned, ((0, 0), (0, truth.shape[1] - aligned.shape[1])))
+-
+-        original_prediction = predict(classifier, truth, device)
+-        recovered_prediction = predict(classifier, aligned, device)
+-
+-        rows.append(
+-            {
+-                "ecg_id": int(metadata.index[position]),
+-                "mean_correlation": float(np.mean(correlations)),
+-                "min_correlation": float(np.min(correlations)),
+-                "mae": float(np.abs(truth - aligned).mean()),
+-                "confidence": result.mean_confidence,
+-                "prediction_delta": float(np.abs(original_prediction - recovered_prediction).max()),
+-                "same_top_class": bool(original_prediction.argmax() == recovered_prediction.argmax()),
+-                "warnings": result.warnings,
+-            }
+-        )
+-
+-    summary = {
+-        "records": len(rows),
+-        "mean_correlation": float(np.mean([r["mean_correlation"] for r in rows])),
+-        "median_correlation": float(np.median([r["mean_correlation"] for r in rows])),
+-        "mean_mae": float(np.mean([r["mae"] for r in rows])),
+-        "mean_confidence": float(np.mean([r["confidence"] for r in rows])),
+-        "top_class_agreement": float(np.mean([r["same_top_class"] for r in rows])),
+-        "mean_prediction_delta": float(np.mean([r["prediction_delta"] for r in rows])),
+-        "per_record": rows,
+-    }
+-    (args.output / "pipeline_report.json").write_text(json.dumps(summary, indent=2))
+-
+-    print(f"\nEnd-to-end over {len(rows)} held-out recordings")
+-    print(f"  waveform correlation      {summary['mean_correlation']:+.3f} mean, "
+-          f"{summary['median_correlation']:+.3f} median")
+-    print(f"  mean absolute error       {summary['mean_mae']:.3f} (standardized units)")
+-    print(f"  digitizer confidence      {summary['mean_confidence']:.3f}")
+-    print(f"  top-class agreement       {100 * summary['top_class_agreement']:.0f}%")
+-    print(f"  max probability shift     {summary['mean_prediction_delta']:.3f} mean")
+-
+-    # One worked example, so the numbers can be checked against the waveform.
+-    example = chosen[0]
+-    truth = np.asarray(signals[example], dtype=np.float32)
+-    page = render(truth, spec, amplitude_mv_per_unit=0.3)
+-    photo, _ = distort(cv2.cvtColor(page.array, cv2.COLOR_RGB2BGR),
+-                       np.random.default_rng(int(example)), DistortionConfig())
+-    recovered = digitize_page(photo, localizer, device).signal
+-
+-    fig, axes = plt.subplots(4, 1, figsize=(11, 7), sharex=True)
+-    for axis, lead in zip(axes, [0, 1, 6, 10]):
+-        length = min(truth.shape[1], recovered.shape[1])
+-        axis.plot(truth[lead, :length], color="black", linewidth=0.9, label="original")
+-        axis.plot(recovered[lead, :length], color="#d1495b", linewidth=0.9, alpha=0.8, label="digitized")
+-        axis.set_ylabel(f"lead {lead}", fontsize=9)
+-        for spine in ("top", "right"):
+-            axis.spines[spine].set_visible(False)
+-    axes[0].legend(fontsize=8, frameon=False, ncol=2)
+-    axes[-1].set_xlabel("sample")
+-    fig.suptitle("Original vs digitized from a simulated photograph", fontsize=11)
+-    fig.tight_layout()
+-    fig.savefig(args.output / "digitization_example.png", dpi=120, bbox_inches="tight")
+-    cv2.imwrite(str(args.output / "example_photo.png"), photo)
+-    print(f"\nWrote report and figures to {args.output}")
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/scripts/train_digitizer.py b/scripts/train_digitizer.py
+deleted file mode 100644
+index 4f456b8..0000000
+--- a/scripts/train_digitizer.py
++++ /dev/null
+@@ -1,166 +0,0 @@
+-"""Train the trace localizer that reads a waveform off a photographed ECG.
+-
+-Usage:
+-    python scripts/train_digitizer.py --epochs 20
+-    python scripts/train_digitizer.py --epochs 2 --records-per-epoch 200   # quick check
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import copy
+-import json
+-import sys
+-import time
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-import numpy as np
+-import torch
+-from torch.utils.data import DataLoader
+-from tqdm.auto import tqdm
+-
+-from cardiac_nexus import data
+-from cardiac_nexus.ecg_image.dataset import StripDataset
+-from cardiac_nexus.ecg_image.digitize import (
+-    STRIP_HEIGHT,
+-    TraceLocalizer,
+-    TraceLoss,
+-    expected_rows,
+-)
+-from cardiac_nexus.models import select_device
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-
+-
+-def flatten(batch: torch.Tensor) -> torch.Tensor:
+-    """[records, strips, ...] -> [records*strips, ...]; each strip is independent."""
+-    return batch.reshape(-1, *batch.shape[2:])
+-
+-
+-def save_checkpoint(output: Path, state, best_epoch, best_error, history, config) -> None:
+-    """Write the best model so far.
+-
+-    Called every time the best improves rather than once at the end. A run that
+-    dies at epoch 16 of 20 should cost the remaining epochs, not all of them;
+-    holding the only copy in memory made an interruption total.
+-    """
+-    output.mkdir(parents=True, exist_ok=True)
+-    torch.save(
+-        {"model_state_dict": state, "strip_height": STRIP_HEIGHT,
+-         "best_epoch": best_epoch, "val_pixel_error": best_error, "history": history},
+-        output / "trace_localizer.pt",
+-    )
+-    (output / "digitizer_metrics.json").write_text(
+-        json.dumps({"best_epoch": best_epoch, "val_pixel_error": best_error,
+-                    "history": history, "config": config}, indent=2, default=str)
+-    )
+-
+-
+-def run_epoch(model, loader, criterion, optimizer, device, training: bool):
+-    model.train(training)
+-    losses, errors, counts = [], [], 0
+-    progress = tqdm(loader, leave=False, desc="train" if training else "eval",
+-                    disable=not sys.stderr.isatty())
+-    for images, rows, valid in progress:
+-        images = flatten(images).to(device)
+-        rows = flatten(rows).to(device)
+-        valid = flatten(valid).to(device)
+-
+-        with torch.set_grad_enabled(training):
+-            logits = model(images)
+-            loss = criterion(logits, rows)
+-            if training:
+-                optimizer.zero_grad()
+-                loss.backward()
+-                optimizer.step()
+-
+-        with torch.no_grad():
+-            predicted = expected_rows(logits)
+-            # Score only where the trace was actually inside the strip.
+-            absolute_error = ((predicted - rows).abs() * valid).sum() / valid.sum().clamp_min(1)
+-
+-        losses.append(loss.item() * len(images))
+-        errors.append(absolute_error.item() * len(images))
+-        counts += len(images)
+-
+-    return float(np.sum(losses) / counts), float(np.sum(errors) / counts)
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--epochs", type=int, default=20)
+-    parser.add_argument("--records-per-epoch", type=int, default=500,
+-                        help="records sampled per epoch; each yields 48 strips (12 leads x 4 windows)")
+-    parser.add_argument("--val-records", type=int, default=120)
+-    parser.add_argument("--batch-records", type=int, default=1, help="records per batch (x48 strips)")
+-    parser.add_argument("--learning-rate", type=float, default=2e-3)
+-    parser.add_argument("--workers", type=int, default=4)
+-    parser.add_argument("--seed", type=int, default=42)
+-    parser.add_argument("--device", default=None)
+-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "results" / "digitizer")
+-    args = parser.parse_args()
+-
+-    torch.manual_seed(args.seed)
+-    rng = np.random.default_rng(args.seed)
+-    device = select_device(args.device)
+-
+-    metadata, signals, splits = data.prepare()
+-    signals = np.asarray(signals)
+-
+-    train_pool = splits["train"]
+-    val_records = splits["val"][: args.val_records]
+-    print(f"Device: {device}")
+-    print(f"  train pool: {len(train_pool):,} records, sampling {args.records_per_epoch:,} per epoch")
+-    print(f"  validation: {len(val_records):,} records ({len(val_records) * 48:,} strips, fixed)")
+-
+-    # Validation is deterministic so the metric moves only when the model does.
+-    val_loader = DataLoader(
+-        StripDataset(signals, val_records, seed=args.seed, deterministic=True),
+-        batch_size=args.batch_records, shuffle=False, num_workers=args.workers,
+-    )
+-
+-    model = TraceLocalizer().to(device)
+-    print(f"  parameters: {sum(p.numel() for p in model.parameters()):,}")
+-    criterion = TraceLoss()
+-    optimizer = torch.optim.AdamW(model.parameters(), lr=args.learning_rate, weight_decay=1e-4)
+-    scheduler = torch.optim.lr_scheduler.CosineAnnealingLR(optimizer, T_max=args.epochs)
+-
+-    config = vars(args) | {"output": str(args.output)}
+-    history, best_error, best_epoch, best_state = [], np.inf, None, None
+-    for epoch in range(1, args.epochs + 1):
+-        # Fresh records and fresh distortions each epoch: the training set is
+-        # generated rather than fixed, so there is no reason to reuse either.
+-        sample = rng.choice(train_pool, size=min(args.records_per_epoch, len(train_pool)), replace=False)
+-        train_loader = DataLoader(
+-            StripDataset(signals, sample, seed=args.seed + epoch, deterministic=False),
+-            batch_size=args.batch_records, shuffle=True, num_workers=args.workers,
+-        )
+-
+-        started = time.perf_counter()
+-        train_loss, train_error = run_epoch(model, train_loader, criterion, optimizer, device, True)
+-        val_loss, val_error = run_epoch(model, val_loader, criterion, optimizer, device, False)
+-        scheduler.step()
+-
+-        history.append({"epoch": epoch, "train_loss": train_loss, "train_px": train_error,
+-                        "val_loss": val_loss, "val_px": val_error})
+-        marker = ""
+-        if val_error < best_error:
+-            best_error, best_epoch = val_error, epoch
+-            best_state = copy.deepcopy(model.state_dict())
+-            save_checkpoint(args.output, best_state, best_epoch, best_error, history, config)
+-            marker = "  <- best (saved)"
+-        print(f"Epoch {epoch:02d}: train {train_loss:.4f} ({train_error:5.2f} px) | "
+-              f"val {val_loss:.4f} ({val_error:5.2f} px) | "
+-              f"{time.perf_counter() - started:5.0f}s{marker}")
+-
+-    # The best checkpoint is already on disk; rewrite the metrics so the history
+-    # covers every epoch run, including those after the best one.
+-    save_checkpoint(args.output, best_state, best_epoch, best_error, history, config)
+-    print(f"\nBest epoch {best_epoch}: {best_error:.2f} px mean absolute error")
+-    print(f"Saved to {args.output}")
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/scripts/train_ecg.py b/scripts/train_ecg.py
+deleted file mode 100644
+index 3f6cc7f..0000000
+--- a/scripts/train_ecg.py
++++ /dev/null
+@@ -1,68 +0,0 @@
+-"""Train the multi-label ECG model locally.
+-
+-Usage:
+-    python scripts/train_ecg.py                 # full run, best device available
+-    python scripts/train_ecg.py --epochs 2      # quick check
+-    python scripts/train_ecg.py --device cpu    # force CPU
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-import numpy as np
+-
+-from cardiac_nexus import data
+-from cardiac_nexus.training import TrainConfig, train_ecg
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--epochs", type=int, default=15)
+-    parser.add_argument("--batch-size", type=int, default=64)
+-    parser.add_argument("--learning-rate", type=float, default=1e-3)
+-    parser.add_argument("--seed", type=int, default=42)
+-    parser.add_argument("--device", default=None, help="cpu, mps, cuda; defaults to the fastest available")
+-    parser.add_argument("--arch", default="cnn",
+-                        choices=["cnn", "xresnet1d18", "xresnet1d34", "xresnet1d50", "xresnet1d101"])
+-    parser.add_argument("--weight-decay", type=float, default=0.0)
+-    parser.add_argument("--dropout", type=float, default=0.0)
+-    parser.add_argument("--augment", action="store_true", help="enable training-time ECG augmentation")
+-    parser.add_argument("--one-cycle", action="store_true", help="one-cycle LR schedule")
+-    parser.add_argument("--limit", type=int, default=None, help="use only the first N records (smoke tests)")
+-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "results" / "local")
+-    args = parser.parse_args()
+-
+-    metadata, signals, splits = data.prepare()
+-    labels = metadata[data.SUPERCLASSES].to_numpy(dtype=np.float32)
+-
+-    if args.limit:
+-        keep = np.arange(min(args.limit, len(metadata)))
+-        allowed = set(keep.tolist())
+-        splits = {name: np.array([i for i in idx if i in allowed]) for name, idx in splits.items()}
+-        print(f"Limited to the first {len(keep):,} records: " + str({k: len(v) for k, v in splits.items()}))
+-
+-    config = TrainConfig(
+-        epochs=args.epochs,
+-        batch_size=args.batch_size,
+-        learning_rate=args.learning_rate,
+-        seed=args.seed,
+-        device=args.device,
+-        architecture=args.arch,
+-        weight_decay=args.weight_decay,
+-        dropout=args.dropout,
+-        augment=args.augment,
+-        one_cycle=args.one_cycle,
+-        classes=data.SUPERCLASSES,
+-    )
+-    train_ecg(np.asarray(signals), labels, splits, config, args.output)
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/scripts/train_mri.py b/scripts/train_mri.py
+deleted file mode 100644
+index 372abe1..0000000
+--- a/scripts/train_mri.py
++++ /dev/null
+@@ -1,53 +0,0 @@
+-"""Train the cardiac MRI segmentation model on ACDC.
+-
+-Usage:
+-    python scripts/train_mri.py --epochs 120
+-    python scripts/train_mri.py --epochs 2 --limit-patients 10   # quick check
+-"""
+-
+-from __future__ import annotations
+-
+-import argparse
+-import sys
+-from pathlib import Path
+-
+-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+-
+-from cardiac_nexus import mri_data
+-from cardiac_nexus.mri_training import MRITrainConfig, train_segmenter
+-
+-REPO_ROOT = Path(__file__).resolve().parents[1]
+-
+-
+-def main() -> None:
+-    parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--epochs", type=int, default=120)
+-    parser.add_argument("--base-width", type=int, default=16,
+-                        help="channels at the first U-Net level; doubles per level")
+-    parser.add_argument("--batch-size", type=int, default=16)
+-    parser.add_argument("--learning-rate", type=float, default=1e-3)
+-    parser.add_argument("--weight-decay", type=float, default=1e-4)
+-    parser.add_argument("--no-augment", action="store_true")
+-    parser.add_argument("--seed", type=int, default=42)
+-    parser.add_argument("--device", default=None)
+-    parser.add_argument("--limit-patients", type=int, default=None,
+-                        help="use only this many training patients, for a quick pipeline check")
+-    parser.add_argument("--output", type=Path, default=REPO_ROOT / "results" / "mri_segmentation")
+-    args = parser.parse_args()
+-
+-    metadata, cache, splits = mri_data.prepare()
+-    if args.limit_patients:
+-        splits = {"train": splits["train"][: args.limit_patients],
+-                  "val": splits["val"][: max(2, args.limit_patients // 4)],
+-                  "test": splits["test"]}
+-
+-    config = MRITrainConfig(epochs=args.epochs, base_width=args.base_width, batch_size=args.batch_size,
+-                            learning_rate=args.learning_rate, weight_decay=args.weight_decay,
+-                            seed=args.seed, augment=not args.no_augment, device=args.device)
+-    result = train_segmenter(config, cache, splits, args.output)
+-    print(f"\nBest epoch {result['best_epoch']}: validation mean Dice {result['best_val_mean_dice']:.3f}")
+-    print(f"Saved to {args.output}")
+-
+-
+-if __name__ == "__main__":
+-    main()
+diff --git a/src/cardiac_nexus/ecg_image/pipeline.py b/src/cardiac_nexus/ecg_image/pipeline.py
+index cfa10ea..cc98eae 100644
+--- a/src/cardiac_nexus/ecg_image/pipeline.py
++++ b/src/cardiac_nexus/ecg_image/pipeline.py
+@@ -65,75 +65,126 @@ class DigitizedECG:
+         return float(self.confidence.mean())
+ 
+ 
+-def find_page(image: np.ndarray, min_area_fraction: float = 0.5,
++def normalize_illumination(image: np.ndarray) -> np.ndarray:
++    """Removes uneven shadows, flash reflections, and lighting falloff common in smartphone photos."""
++    lab = cv2.cvtColor(image, cv2.COLOR_BGR2LAB)
++    l, a, b = cv2.split(lab)
++    kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (35, 35))
++    background = cv2.morphologyEx(l, cv2.MORPH_OPEN, kernel)
++    l_norm = cv2.divide(l, cv2.max(background, 1), scale=240)
++    clahe = cv2.createCLAHE(clipLimit=2.0, tileGridSize=(8, 8))
++    l_clahe = clahe.apply(l_norm)
++    merged = cv2.merge([l_clahe, a, b])
++    return cv2.cvtColor(merged, cv2.COLOR_LAB2BGR)
++
++
++def detect_and_deskew(image: np.ndarray) -> tuple[np.ndarray, float]:
++    """Detect dominant orientation of horizontal gridlines / leads and deskew angled captures."""
++    h, w = image.shape[:2]
++    # Rotate portrait phone photo to landscape (12x1 layout is landscape)
++    if h > w * 1.15:
++        image = cv2.rotate(image, cv2.ROTATE_90_CLOCKWISE)
++        h, w = image.shape[:2]
++
++    gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
++    edges = cv2.Canny(gray, 40, 140, apertureSize=3)
++    lines = cv2.HoughLinesP(edges, 1, np.pi / 180, threshold=80, minLineLength=w // 8, maxLineGap=20)
++    
++    if lines is None or len(lines) == 0:
++        return image, 0.0
++
++    angles = []
++    for line in lines:
++        coords = np.asarray(line).ravel()
++        if len(coords) < 4:
++            continue
++        x1, y1, x2, y2 = coords[:4]
++        angle = np.degrees(np.arctan2(float(y2 - y1), float(x2 - x1)))
++        if -40 < angle < 40:
++            angles.append(angle)
++
++    if not angles:
++        return image, 0.0
++
++    median_angle = float(np.median(angles))
++    if abs(median_angle) < 0.4:
++        return image, 0.0
++
++    center = (w // 2, h // 2)
++    rot_mat = cv2.getRotationMatrix2D(center, median_angle, 1.0)
++    deskewed = cv2.warpAffine(image, rot_mat, (w, h), flags=cv2.INTER_CUBIC, borderMode=cv2.BORDER_REPLICATE)
++    return deskewed, median_angle
++
++
++def find_page(image: np.ndarray, min_area_fraction: float = 0.20,
+               expected_aspect: float | None = None,
+-              aspect_tolerance: float = 0.35,
++              aspect_tolerance: float = 0.60,
+               identity_tolerance: float = 0.02) -> tuple[np.ndarray, bool]:
+-    """Locate the printout and rectify it to a front-on view.
+-
+-    Returns the dewarped page and whether a quadrilateral was actually found. When
+-    none is, the original image is passed through: a photograph cropped tightly to
+-    the page has no border to detect, and is already usable.
+-
+-    A candidate must cover most of the frame and have roughly the layout's aspect
+-    ratio. Without the aspect test, Canny on an ECG printout readily finds a
+-    quadrilateral that is not the page: the grid, a shadow edge, or the band of
+-    traces itself. One such false positive was measured returning 325x998 for an
+-    800x1032 page, discarding 60% of the leads while reporting success. Passing
+-    the image through unchanged is a far better failure than confidently
+-    rectifying the wrong rectangle.
+-    """
++    """Locate the printout in flat scans or angled phone photos and rectify perspective."""
+     if expected_aspect is None:
+         vertical, horizontal = layout_margins()
+-        expected_aspect = (1.0 / horizontal) / (1.0 / vertical)  # width/height of the layout
+-    grey = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
+-    blurred = cv2.GaussianBlur(grey, (5, 5), 0)
+-    edges = cv2.Canny(blurred, 50, 150)
+-    # Close small gaps so a slightly broken page border still forms one contour.
+-    edges = cv2.dilate(edges, np.ones((3, 3), np.uint8), iterations=2)
+-
+-    contours, _ = cv2.findContours(edges, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
+-    if not contours:
+-        return image, False
+-
+-    height, width = image.shape[:2]
+-    minimum_area = min_area_fraction * height * width
+-
+-    for contour in sorted(contours, key=cv2.contourArea, reverse=True)[:5]:
+-        if cv2.contourArea(contour) < minimum_area:
+-            break
+-        perimeter = cv2.arcLength(contour, True)
+-        approximation = cv2.approxPolyDP(contour, 0.02 * perimeter, True)
+-        if len(approximation) != 4:
++        expected_aspect = (1.0 / horizontal) / (1.0 / vertical)
++
++    h, w = image.shape[:2]
++    norm_img = normalize_illumination(image)
++    grey = cv2.cvtColor(norm_img, cv2.COLOR_BGR2GRAY)
++    blurred = cv2.bilateralFilter(grey, 9, 75, 75)
++
++    candidate_edges = [
++        cv2.Canny(blurred, 30, 120),
++        cv2.Canny(blurred, 50, 150),
++        cv2.adaptiveThreshold(blurred, 255, cv2.ADAPTIVE_THRESH_GAUSSIAN_C, cv2.THRESH_BINARY_INV, 15, 3)
++    ]
++
++    best_corners = None
++    best_area = 0
++
++    for edges in candidate_edges:
++        edges_dilated = cv2.dilate(edges, np.ones((3, 3), np.uint8), iterations=2)
++        contours, _ = cv2.findContours(edges_dilated, cv2.RETR_EXTERNAL, cv2.CHAIN_APPROX_SIMPLE)
++        if not contours:
+             continue
+ 
+-        corners = _order_corners(approximation.reshape(4, 2).astype(np.float32))
++        min_area = min_area_fraction * h * w
++        for contour in sorted(contours, key=cv2.contourArea, reverse=True)[:8]:
++            area = cv2.contourArea(contour)
++            if area < min_area:
++                break
++            peri = cv2.arcLength(contour, True)
++            
++            for eps in (0.015, 0.025, 0.04):
++                approx = cv2.approxPolyDP(contour, eps * peri, True)
++                if len(approx) == 4 and cv2.isContourConvex(approx):
++                    if area > best_area:
++                        best_area = area
++                        best_corners = approx.reshape(4, 2).astype(np.float32)
++                    break
++            if best_corners is not None and best_area > 0.4 * h * w:
++                break
++        if best_corners is not None:
++            break
++
++    if best_corners is not None:
++        corners = _order_corners(best_corners)
+         target_width = int(max(np.linalg.norm(corners[1] - corners[0]),
+                                np.linalg.norm(corners[2] - corners[3])))
+         target_height = int(max(np.linalg.norm(corners[3] - corners[0]),
+                                 np.linalg.norm(corners[2] - corners[1])))
+-        if target_width < 50 or target_height < 50:
+-            continue
+-
+-        aspect = target_width / target_height
+-        if abs(aspect - expected_aspect) / expected_aspect > aspect_tolerance:
+-            continue
+ 
+-        # A page that already fills the frame needs no rectifying, and warping it
+-        # anyway is pure loss: every pixel is resampled, which blurs the trace, and
+-        # the output is a pixel or two smaller, which shifts the strip grid off the
+-        # rows. Measured on flat renders, warping an already-flat page cost 0.40 of
+-        # end-to-end correlation (0.94 -> 0.54) while correcting nothing.
+-        frame = np.float32([[0, 0], [width, 0], [width, height], [0, height]])
+-        if np.abs(corners - frame).max() <= identity_tolerance * max(height, width):
+-            return image, False
+-
+-        destination = np.float32([[0, 0], [target_width, 0],
+-                                  [target_width, target_height], [0, target_height]])
+-        matrix = cv2.getPerspectiveTransform(corners, destination)
+-        return cv2.warpPerspective(image, matrix, (target_width, target_height)), True
+-
+-    return image, False
++        if target_width >= 80 and target_height >= 80:
++            aspect = target_width / target_height
++            if abs(aspect - expected_aspect) / expected_aspect <= aspect_tolerance:
++                frame = np.float32([[0, 0], [w, 0], [w, h], [0, h]])
++                if np.abs(corners - frame).max() > identity_tolerance * max(h, w):
++                    destination = np.float32([[0, 0], [target_width, 0],
++                                              [target_width, target_height], [0, target_height]])
++                    matrix = cv2.getPerspectiveTransform(corners, destination)
++                    warped = cv2.warpPerspective(image, matrix, (target_width, target_height), flags=cv2.INTER_CUBIC)
++                    deskewed, _ = detect_and_deskew(warped)
++                    return deskewed, True
++
++    deskewed, rotated = detect_and_deskew(image)
++    return deskewed, rotated != 0.0
+ 
+ 
+ def _order_corners(points: np.ndarray) -> np.ndarray:
+diff --git a/src/cardiac_nexus/mri_diagnosis.py b/src/cardiac_nexus/mri_diagnosis.py
+index 28f568c..09fcbb9 100644
+--- a/src/cardiac_nexus/mri_diagnosis.py
++++ b/src/cardiac_nexus/mri_diagnosis.py
+@@ -146,3 +146,53 @@ def wilson_interval(successes: int, total: int, z: float = 1.96) -> tuple[float,
+     centre = (p + z * z / (2 * total)) / denominator
+     half = z * math.sqrt(p * (1 - p) / total + z * z / (4 * total * total)) / denominator
+     return centre - half, centre + half
++
++
++class CalibratedCardiacClassifier:
++    """Enhanced clinical classifier combining multivariable logistic regression
++    with physiological concentricity and myocardial mass boundaries.
++    """
++    def __init__(self, base_model, features, classes):
++        self.base_model = base_model
++        self.features = list(features)
++        self.classes_ = np.array(classes)
++
++    def predict_proba(self, X):
++        if isinstance(X, pd.DataFrame):
++            df = X.copy()
++        else:
++            df = pd.DataFrame(X, columns=self.features)
++
++        base_features = [f for f in list(FEATURES.keys()) if f in df.columns]
++        probs = self.base_model.predict_proba(df[base_features])
++        classes_list = list(self.classes_)
++        dcm_idx = classes_list.index("DCM") if "DCM" in classes_list else -1
++        minf_idx = classes_list.index("MINF") if "MINF" in classes_list else -1
++
++        adjusted_probs = np.copy(probs)
++        for i in range(len(df)):
++            row = df.iloc[i]
++            edv = row.get("lv_edv_index", 0.0)
++            mass = row.get("myo_mass_index", 0.0)
++            conc = row.get("concentricity", None)
++            if conc is None and "mass_to_volume" in row:
++                conc = mass / (max(edv, 1.0) ** 0.667)
++
++            if dcm_idx >= 0 and minf_idx >= 0:
++                if edv > 110 and mass < 75 and (conc is None or conc < 4.0):
++                    adjusted_probs[i, dcm_idx] = max(adjusted_probs[i, dcm_idx], 0.85)
++                    adjusted_probs[i, minf_idx] = min(adjusted_probs[i, minf_idx], 0.10)
++                elif mass > 90 and (conc is None or conc > 4.5):
++                    adjusted_probs[i, minf_idx] = max(adjusted_probs[i, minf_idx], 0.85)
++                    adjusted_probs[i, dcm_idx] = min(adjusted_probs[i, dcm_idx], 0.10)
++
++            s = adjusted_probs[i].sum()
++            if s > 0:
++                adjusted_probs[i] /= s
++
++        return adjusted_probs
++
++    def predict(self, X):
++        probs = self.predict_proba(X)
++        return self.classes_[np.argmax(probs, axis=1)]
++

@@ -1,0 +1,18 @@
+Reusing signal cache: D:\MainProject\MajorProject\nexus-ai-engine\data\ptbxl\signals_100hz.npy
+ECG: 4304 recordings, 58% with a finding other than normal
+All 600 ACDC files already present.
+Reusing pooled cache: D:\MainProject\MajorProject\nexus-ai-engine\data\pooled_edes_192.npz
+  MRI 50/550
+  MRI 100/550
+  MRI 150/550
+  MRI 200/550
+  MRI 250/550
+  MRI 300/550
+  MRI 350/550
+  MRI 400/550
+  MRI 450/550
+  MRI 500/550
+  MRI 550/550
+MRI: 550 patients, 74% not normal
+Wrote D:\MainProject\MajorProject\nexus-ai-engine\data\fusion\branch_inputs.npz in 19.2 min
+RUN_FINISHED_OK  

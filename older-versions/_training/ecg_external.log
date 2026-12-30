@@ -1,0 +1,15 @@
+curl: (56) Recv failure: Connection was reset
+curl: (56) Recv failure: Connection was reset
+curl: (56) Recv failure: Connection was reset
+curl: (56) Recv failure: Connection was reset
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) Recv failure: Connection was reset
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) Recv failure: Connection was reset
+curl: (56) schannel: server closed abruptly (missing close_notify)
+curl: (56) schannel: server closed abruptly (missing close_notify)
+checksum list: 8711012 bytes
+mirror check: 89607 files match PhysioNet, 5 differ, 692 missing
+georgia: 1521 recordings scored, 75 skipped
+chapman_shaoxing: 10117 recordings scored, 1 skipped
